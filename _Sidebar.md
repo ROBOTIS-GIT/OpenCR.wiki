@@ -4,10 +4,13 @@
 
 ###### Bootloader
  * [[Overview]] 
- * [[Settings]]
+ * [[Develop]]
  * [[Boot Sequence]] 
  * [[Communication protocol]] 
 
+
+###### Downloader
+ * [[Overview]] 
 
 
 ###### Arduino Support
