@@ -1,12 +1,10 @@
 ###### [[Home]]
-###### [Hardware]
+###### Hardware
  * [[Specification|Hardware_Specification]]
 
 ###### Bootloader
  * [[Overview]] 
  * [[Settings]]
- * [[Memory Map]] 
- * [[Pin Specifications]] 
  * [[Boot Sequence]] 
  * [[Communication protocol]] 
 
