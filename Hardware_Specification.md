@@ -12,7 +12,7 @@ Hardware Specification
    * 3-axis  gyroscope
    * 3-axis  accelerometer
    * 3-axis  magnetometer 
-   * SPI Comunication(MAX 20Mhz)
+   * SPI Comunication
 
 ### Digital I/O
  * 18 x GPIO
