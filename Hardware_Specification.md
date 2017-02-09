@@ -2,15 +2,10 @@ Hardware Specification
 =====================
 
 
-
-
 ### Microcontroller
  * STM32F746NGH6 (LQFP144)
    * 32-bit ARM Cortex®-M7 with  FPU (216 MHz, 462 DMIPS)
    * 1-Mbyte Flash memory, 320-Kbyte RAM, L1 cache
-
-
-
 
 ### Sensor
  * InvenSense MPU9250
@@ -20,17 +15,29 @@ Hardware Specification
    * SPI Comunication(MAX 20Mhz)
 
 ### Digital I/O
- * 18 GPIO
- * 6 PWM
- * 3 UART
- * 1 I2C
- * 1 SPI
- * 1 CAN
- * 2 button
- * 4 User LED
+ * 18 x GPIO
+ * 6 x PWM
+ * 3 x UART
+ * 1 x I2C
+ * 1 x SPI
+ * 1 x CAN
+ * 2 x Push Button
+ * 2 x Dip Switch
+ * 4 x User LED
 
 ### Analog Input
- * 6 ADC Channels(8bit)
+ * 6 x ADC Channels(8bit)
+
+### Dynamixel Interface
+ * 3 x RS485
+ * 3 x TTL
+
+### ROBOTIS Dynamixel Interface
+ * 3 x RS485
+ * 3 x TTL
+
+### ROBOTIS OLLO Interface
+ * 4 x 5pin OLLO
 
 ### Powers
  * External input source 
