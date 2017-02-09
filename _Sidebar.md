@@ -1,4 +1,7 @@
 ###### [[Home]]
+###### [Hardware]
+ * [[Specification|Hardware_Specification]]
+
 ###### Bootloader
  * [[Overview]] 
  * [[Settings]]
