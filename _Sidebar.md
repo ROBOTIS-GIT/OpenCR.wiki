@@ -15,7 +15,7 @@
 
 ###### Arduino Support
  * [[Drivers]] 
- * [[Install]]
+ * [[Install Arduino IDE]]
 
  
 
