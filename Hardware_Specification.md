@@ -4,8 +4,7 @@ Hardware Specification
 
 
 
-Microcontroller
-------
+### Microcontroller
  * STM32F746NGH6 (LQFP144)
    * 32-bit ARM Cortex®-M7 with  FPU (216 MHz, 462 DMIPS)
    * 1-Mbyte Flash memory, 320-Kbyte RAM, L1 cache
@@ -13,17 +12,27 @@ Microcontroller
 
 
 
-Sensor
-------
+### Sensor
  * InvenSense MPU9250
    * 3-axis  gyroscope
    * 3-axis  accelerometer
    * 3-axis  magnetometer 
    * SPI Comunication(MAX 20Mhz)
 
+### Digital I/O
+ * 18 GPIO
+ * 6 PWM
+ * 3 UART
+ * 1 I2C
+ * 1 SPI
+ * 1 CAN
+ * 2 button
+ * 4 User LED
 
-Powers
-------
+### Analog Input
+ * 6 ADC Channels(8bit)
+
+### Powers
  * External input source 
    * 5V USB 
    * 7-24 V (Battery or SMPS)
