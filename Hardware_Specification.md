@@ -10,6 +10,18 @@ Microcontroller
    * 32-bit ARM Cortex®-M7 with  FPU (216 MHz, 462 DMIPS)
    * 1-Mbyte Flash memory, 320-Kbyte RAM, L1 cache
 
+
+
+
+Sensor
+------
+ * InvenSense MPU9250
+   * 3-axis  gyroscope
+   * 3-axis  accelerometer
+   * 3-axis  magnetometer 
+   * SPI Comunication(MAX 20Mhz)
+
+
 Powers
 ------
  * External input source 
@@ -22,16 +34,4 @@ Powers
  * Power LED: LD1 (red, 3.3 V power on)
  * Reset button x 1 (for power reset of board)
  * Power on/off switch x 1
-
-
-Sensor
-------
- * InvenSense MPU9250
-   * 3-axis  gyroscope
-   * 3-axis  accelerometer
-   * 3-axis  magnetometer 
-   * SPI Comunication(MAX 20Mhz)
-
-
-
 
