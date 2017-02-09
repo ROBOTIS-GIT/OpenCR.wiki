@@ -10,6 +10,20 @@ Microcontroller
    * 32-bit ARM Cortex®-M7 with  FPU (216 MHz, 462 DMIPS)
    * 1-Mbyte Flash memory, 320-Kbyte RAM, L1 cache
 
+Powers
+------
+ * External input source 
+   * 5V USB 
+   * 7-24 V (Battery or SMPS)
+ * External output source 
+    * 12V@1A
+    * 5V@4A
+    * 3.3V@800mA
+ * Power LED: LD1 (red, 3.3 V power on)
+ * Reset button x 1 (for power reset of board)
+ * Power on/off switch x 1
+
+
 Sensor
 ------
  * InvenSense MPU9250
