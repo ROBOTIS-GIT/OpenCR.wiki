@@ -16,6 +16,8 @@
 ###### Arduino Support
  * [[Drivers]] 
  * [[Install Arduino IDE]]
+ * [[Install OpenCR]]
+
 
  
 
