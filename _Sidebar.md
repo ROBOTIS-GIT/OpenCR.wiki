@@ -1,4 +1,4 @@
-###### Home
+###### [Home]
 ###### Bootloader
  * [[Overview]] 
  * [[Settings]]
