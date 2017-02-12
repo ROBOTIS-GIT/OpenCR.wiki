@@ -1,6 +1,13 @@
 ## 목차
 
-
+ - [USB port settings](#usb-port-settings)
+ - [Compiler Settings](#compiler-settings)
+ - [Install the Arduino IDE](#install-the-arduino-ide)
+ - [Run the Arduino IDE](#run-the-arduino-ide)
+ - [Porting the OpenCR board to the Arduino IDE](#porting-the-opencr-board-to-the-arduino-ide)
+ - [Install the OpenCR package via Boards Manager](#install-the-opencr-package-via-boards-manager)
+ - [Modemmanager removal](#modemmanager-removal)
+ - [Bootloader writing](#bootloader-writing)
 
 ***
 
