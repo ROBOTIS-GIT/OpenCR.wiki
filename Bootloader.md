@@ -2,10 +2,10 @@
 
  - [개요](#개요)
  - [개발환경](#개발환경)
- - [Memory](#Memory)
- - [Pin 사양](#Pin 사양)
- - [Boot Sequence](#Boot Sequence)
- - [통신 프로토콜](#통신 프로토콜)
+ - [Memory Map](#memory-map)
+ - [Pin 사양](#pin-사양)
+ - [Boot Sequence](#boot-sequence)
+ - [통신 프로토콜](#통신-프로토콜)
  
 
 
@@ -20,7 +20,7 @@
 지원 OS | Windows, Linux, Mac
 컴파일러 | gcc arm 5.4 2016q2
 
-## Memory
+## Memory Map
 OpenCR에 사용된 STM32F746은 내부 플래시 메모리가 1024KB이고, 각각의 영역은 아래와 같이  정의 되어 있다. 부트로더는 플래시 메모리에서 가장 아래의 주소에 위치해 있으며 전원 On 및 리셋시에 부트로더가 처음으로 실행이 된다. 
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_01.png?raw=true)
