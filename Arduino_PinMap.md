@@ -43,3 +43,11 @@ OpenCR 추가 LED는 4개로 구성되어 있으며 아두이노 핀 22~25로 �
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_08.png?raw=true)
 
 
+## 아두이노 Pin Map
+0~21번까지는 아두이노 우노와 동일한 핀맵이며 그 이후 부터는 OpenCR에 추가된 핀에 대한 매핑이다. 
+
+Arduino Pin Number | Function | 1 | 2 | 3 
+--- | --- | --- | --- | --- 
+0 | UART RXD | UART6_RX
+1 | UART TXD | UART6 TX
+2 | |||EXTI_0
