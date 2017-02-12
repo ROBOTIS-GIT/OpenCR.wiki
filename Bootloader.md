@@ -78,6 +78,23 @@ https://github.com/ROBOTIS-GIT/OpenCR/blob/master/arduino/opencr_bootloader/comm
 
 정의된 xml파일은 MavLink 유틸리티를 통해서 사용하고자 하는 언어의 명령어 코드로 변환을 해서 사용해야 한다. MavLink는 아래 github에서 소스코드를 내려 받는다. 
 
+[https://github.com/mavlink/mavlink/](https://github.com/mavlink/mavlink/)
+
+파이썬으로 작성이 되어 있으며 Python 2.7이상이 필요함으로 설치되어 있지 않다면 추가한다.
+
+```
+$ sudo apt-get install python-tk
+$ sudo apt-get install python-future
+$ python mavgenerate.py
+```
+
+MAVLink Generator를 실행시면 GUI 화면이 나오고 XML에 이미 작성한 XML파일을 선택하고 Language에는 C언어를 프로토콜 버전은 1.0으로 설정을 한다. Out에 출력을 위한 폴더이름을 선택하고 Generate를 선택하면 xml파일을 바탕으로 추가한 명령어를 사용 할 수 있는 함수 헤더파일이 생성이 되고, 펌웨어에서 사용하면 된다.
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_04.png?raw=true)
+
+최종 생성된 통신 코드는 아래와 같다. 
+
+[https://github.com/ROBOTIS-GIT/OpenCR/tree/master/arduino/opencr_bootloader/common/msg/mavlink](https://github.com/ROBOTIS-GIT/OpenCR/tree/master/arduino/opencr_bootloader/common/msg/mavlink)
 
 
 
