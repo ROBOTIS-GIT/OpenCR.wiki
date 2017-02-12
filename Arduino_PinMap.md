@@ -69,4 +69,20 @@ Arduino Pin Number | Function | 1 | 2 | 3
 17 | ADC | A1 ||
 18 | ADC | A2 ||
 19 | ADC | A3 ||
+20 | ADC | A4 ||
+21 | ADC | A5 ||
+
+### OpenCR용 추가 핀맵
+Arduino Pin Number | Function | 1 | 2 | 3 
+--- | --- | --- | --- | --- 
+22 | BDPIN_LED_USER1 ||
+23 | BDPIN_LED_USER2 ||
+24 | BDPIN_LED_USER3 ||
+25 | BDPIN_LED_USER4 ||
+26 | BDPIN_DIP_SW_1 ||
+27 | BDPIN_DIP_SW_2 ||
+28 | BDPIN_SPI_CS_IMU ||
+
+
+
 
