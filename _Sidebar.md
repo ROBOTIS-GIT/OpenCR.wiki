@@ -19,9 +19,9 @@
  - [사용예](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#%EC%82%AC%EC%9A%A9%EC%98%88)
 
 ###### Arduino
- * [[Install in Linux|Arduino_Setup]]
- * [[Install in Mac|Arduino_Setup]]
- * [[Install in Windows|Arduino_Setup]]
+ * [[Install in Linux|Arduino_Setup_Linux]]
+ * [[Install in Mac|Arduino_Setup_Mac]]
+ * [[Install in Windows|Arduino_Setup_Windows]]
  * [[Pin Map|Arduino_PinMap]]
  * Examples
 
