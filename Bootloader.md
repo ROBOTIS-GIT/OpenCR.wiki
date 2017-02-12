@@ -252,6 +252,27 @@ OpenCR을 DFU모드로 실행하기 위해서는 boot버튼을 누른상태에�
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_09.png?raw=true)
 
+### 부트모드 확인
+정상적으로 DFU모드로 되어 있는지 확인을 위해서 lsusb를 실행하면 리스트에 DFU 모드 장치가 표시되게 된다.
+
+```
+$ lsusb
+```
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_10.png?raw=true)
+
+
+### 부트로더 업데이트
+부트로더를 빌드한 후에 bin파일이 있는 폴더로 이동 후 dfu-util을 이용해서 업데이트 한다.
+
+```
+sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D ./opencr_boot.bin
+```
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_11.png?raw=true)
+
+
+
+
 
 
 
