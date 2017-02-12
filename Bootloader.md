@@ -218,6 +218,17 @@ void cmd_read_version( msg_t *p_msg )
 
 ### 폴더 구조
 
+구분 | 내용
+------------ | -------------
+bin | 빌드 후에 생성되는 obj파일과 bin파일등을 저장
+common->bsp | 보드에 종석적인 기능이 포함됨(LED/BUTTON/USH등)
+common->hal | 보드의 하드웨어와 독립적인 함수 폴더
+common->lib | 외부 제공 라이브러리나 공용으로 사용 가능한 라이브러리
+msg->mavlink | Xml에서 생성한 통신 프로토콜 소스
+msg->xml | 명령어를 정의한 xml 파일 저장
+src | 부트로더 기능에 필요한 함수들
 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_08.png?raw=true)
 
 
