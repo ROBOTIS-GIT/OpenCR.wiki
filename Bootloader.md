@@ -92,9 +92,119 @@ MAVLink Generator를 실행시면 GUI 화면이 나오고 XML에 이미 작성�
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_04.png?raw=true)
 
-최종 생성된 통신 코드는 아래와 같다. 
+최종 생성된 통신 코드는 아래 링크에서 볼 수 있다. 
 
 [https://github.com/ROBOTIS-GIT/OpenCR/tree/master/arduino/opencr_bootloader/common/msg/mavlink](https://github.com/ROBOTIS-GIT/OpenCR/tree/master/arduino/opencr_bootloader/common/msg/mavlink)
+
+부트로더가 MavLink 프로토콜을 통해서 펌웨어를 다운로드하고 실행하기 위한 추가적인 명령어는 아래와 같다. 
+
+```C++
+void cmd_read_version( msg_t *p_msg );
+void cmd_read_board_name( msg_t *p_msg );
+void cmd_jump_to_fw( msg_t *p_msg );
+void cmd_flash_fw_write_packet( msg_t *p_msg );
+void cmd_flash_fw_write_begin( msg_t *p_msg );
+void cmd_flash_fw_write_end( msg_t *p_msg );
+void cmd_flash_fw_write_block( msg_t *p_msg );
+void cmd_flash_fw_erase( msg_t *p_msg );
+void cmd_flash_fw_verify( msg_t *p_msg );
+void cmd_flash_fw_read_block( msg_t *p_msg );
+```
+
+### Download Sequence
+
+부트로더의 주요기능은 작성한 펌웨어 파일을 PC에서 전달받아 플래시에 저장하고 저장된 펌웨어를 실행시키는것이다. 다운로드하기위한 순서를 아래와 같이 정리하고, 이를  보면서 필요한 명령어가 무엇인지 절차는 어떻게 진행시켜야 하는지를 확인해 볼 수 있다. 이를 바탕으로 실제 구현을 해 나가면 된다. 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_05.png?raw=true)
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_06.png?raw=true)
+
+
+### 메세지 처리 
+
+실제로 구현된 코드를 보면 main함수에서는 메세지 처리를 위한 msg_process_vcp()함수를 계속 호출한다. 이함수에서는 USB로 들어오는 데이터가 있으면 msg_recv함수를 호출해서 메세지 파싱을 하고 어떤 명령어가 수신되었을 경우에는 TRUE로 리턴하여 해당 명령어 함수를 호출하게 되어 있다. 
+
+```C++
+int main(void)
+{
+  tTime = millis();
+  while(1)
+  {
+    msg_process_vcp();
+  }
+}
+
+void msg_process_vcp(void)
+{
+  BOOL ret;
+  uint8_t ch;
+  msg_t msg;
+
+
+  while(vcp_is_available())
+  {
+    ch = vcp_getch();
+    ret = msg_recv( 0, ch, &msg );
+
+    if( ret == TRUE )
+    {
+      switch( msg.p_msg->msgid )
+      {
+        case MAVLINK_MSG_ID_READ_VERSION:
+          cmd_read_version(&msg);
+          break;
+
+        case MAVLINK_MSG_ID_READ_BOARD_NAME:
+          cmd_read_board_name(&msg);
+          break;
+
+        ... 중략 ...
+        
+       default:
+         cmd_send_error(&msg, ERR_INVALID_CMD);
+         break;
+      }
+    }
+  }
+}
+```
+
+버전을 읽는 함수를 살펴보면  mavlink_msg_read_version_decode()  로 메세지 데이터를 해당 명령의 데이터 구조체로 파싱한다. 파싱된 mav_data에 응답을 보내라는 필드가 활성화 되어 있으면 ACK명령을 통해서 부트로더 버전과 리비전을 보낸다. 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_07.png?raw=true)
+
+```C++
+void cmd_read_version( msg_t *p_msg )
+{
+  err_code_t err_code = OK;
+  mavlink_ack_t     mav_ack;
+  mavlink_read_version_t mav_data;
+
+
+  mavlink_msg_read_version_decode(p_msg->p_msg, &mav_data);
+
+
+  if( mav_data.resp == 1 )
+  {
+    mav_ack.msg_id   = p_msg->p_msg->msgid;
+    mav_ack.err_code = err_code;
+    mav_ack.data[0] = boot_version;
+    mav_ack.data[1] = boot_version>>8;
+    mav_ack.data[2] = boot_version>>16;
+    mav_ack.data[3] = boot_version>>24;
+    mav_ack.data[4] = boot_revision;
+    mav_ack.data[5] = boot_revision>>8;
+    mav_ack.data[6] = boot_revision>>16;
+    mav_ack.data[7] = boot_revision>>24;
+    mav_ack.length  = 8;
+    resp_ack(p_msg->ch, &mav_ack);
+  }
+}
+```
+
+
+### 폴더 구조
+
 
 
 
