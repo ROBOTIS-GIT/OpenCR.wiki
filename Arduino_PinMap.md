@@ -9,3 +9,37 @@ OpenCR은 아두이노 우노와 핀배열이 같은 아두이노 커넥터가 �
 
 ### 아두이노 우노 커넥터 핀맵
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_02.png?raw=true)
+
+
+## USER LED
+OpenCR 추가 LED는 4개로 구성되어 있으며 아두이노 핀 22~25로 매핑되어 있다. 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_03.png?raw=true)
+
+
+## Dip Switch
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_04.png?raw=true)
+
+
+## GPIO
+18핀의 일반 GPIO확장 커넥터가 있으며, 해당 커넥터의 핀들도 아두이노의 GPIO핀으로 매핑되어 있다. 아래 핀번호는 아두이노 핀번호이다.
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_05.png?raw=true)
+
+
+## OLLO 커넥터 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_06.png?raw=true)
+
+
+## 다이나믹셀 커넥터 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_07.png?raw=true)
+
+
+## Push Switch
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_08.png?raw=true)
+
+
