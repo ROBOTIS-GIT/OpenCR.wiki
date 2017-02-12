@@ -2,12 +2,7 @@
 ###### Hardware
  * [[Specification|Hardware_Specification]]
 
-###### Bootloader
- * [[Overview]] 
- * [[Develop]]
- * [[Boot Sequence]] 
- * [[Communication protocol]] 
-
+###### [[Bootloader]]
 
 ###### Downloader
  * [[opencr_ld]] 
