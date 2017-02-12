@@ -6,7 +6,7 @@
  - [Pin 사양](#pin-사양)
  - [Boot Sequence](#boot-sequence)
  - [통신 프로토콜](#통신-프로토콜)
- 
+ - [부트로더 업데이트 ](#부트로더-업데이트)
 
 
 ***
@@ -232,5 +232,16 @@ src | 부트로더 기능에 필요한 함수들
 
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_08.png?raw=true)
+
+
+
+## 부트로더 업데이트 in Linux
+
+OpenCR 보드에 메인 MCU로 사용되는 STM32F7xx 는 DFU를 지원하고 있다. 이는 MCU 자체에 내장된 부트로더가 실행되어 USB를 이용하여 DFU 프로토콜로 플래쉬에 테이터를 라이팅할 수 있게 되는데 주로 부트로더 초기 라이팅, 복구 모드 및 부트로더 업데이트에 사용된다. 기타 JTAG 장비 없이 USB로 부트로더를 올릴 수 있다는 것이 가장 큰 장점이다. STLink와 같은 라이팅 / 디버깅 장비 없이 MCU에 내장된 DFU 모드를 사용해서 펌웨어 라이팅 할 수 있다.
+
+
+### 준비사항(Windows)
+
+
 
 
