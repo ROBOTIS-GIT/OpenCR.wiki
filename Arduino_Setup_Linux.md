@@ -61,5 +61,63 @@ https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_relea
 ![](http://turtlebot3.readthedocs.io/en/latest/_images/ide1.png)
 
 
+### Install the OpenCR package via Boards Manager
+Click Tools → Board → Boards Manager.
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide2.png)
+
+Type OpenCR into the textbox to find the OpenCR by ROBOTIS package. After it finds out, click Install.
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide3.png)
+
+After the installation, “INSTALLED” will be appeared.
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide4.png)
+
+See if OpenCR Board is now on the list of Tools → Board. Click this to import the OpenCR Board source.
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide5.png)
+
+### Port setting
+This step shows the port setting for the program uploads. The OpenCR should be connected to the PC and the OpenCR via the USB ports.
+
+Select Tools → Port → /dev/ttyACM0.
+```
+The value of /dev/ttyACM0 may be different depending on the environment connected to the PC.
+```
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide6.png)
+
+(TODO : the programmer in the picture should be changed into not the AVRISP mkll)
+
+
+
+## Modemmanager removal
+
+After programming with the Arduino IDE and uploading the program to the OpenCR, the OpenCR will be restarted and be reconnected. At the same moment, the modem-related packages of the Linux will send the AT command to manage the device. Thus indicates an connection error on the OpenCR, so this step should be done previously.
+```
+sudo apt-get purge modemmanager
+```
+
+
+## Bootloader writing
+The STM32F7xx, which is used for the main MCU on the OpenCR board, supports DFU(Device Firmware Upgrade). This enables the built-in bootloader of the MCU by itself to boot the DFU protocol by using USB, primarily for the bootloader initialization, the recovery mode, and the bootloader update. The biggest advantage to let the users be able to use bootloader with USB but no other JTAG equipment. Write the firmware by using the DFU mode which is embedded in MCU without writing / debugging equipment, such as STLink.
+
+### Programmer Setting
+
+Select Tools → DFU-UTIL
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide7.png)
+
+
+### Run DFU mode.
+Press the Reset button while the Boot button is being pushed. This activates the DFU mode.
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide8.png)
+
+### Download the bootloader.
+
+Click Tools → Burn Bootloader to download the bootloader.
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide9.png)
+
+
+
 
 
