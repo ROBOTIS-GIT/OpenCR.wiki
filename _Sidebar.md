@@ -5,7 +5,10 @@
  - [개요](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#%EA%B0%9C%EC%9A%94)
  - [개발환경](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
  - [Memory Map](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#memory-map)
-
+ - [Pin 사양](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#pin-%EC%82%AC%EC%96%91)
+ - [Boot Sequence](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#boot-sequence)
+ - [통신 프로토콜](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#%ED%86%B5%EC%8B%A0-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
+ - [부트로더 업데이트](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#%EB%B6%80%ED%8A%B8%EB%A1%9C%EB%8D%94-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 
 ###### [[Downloader]]
 
