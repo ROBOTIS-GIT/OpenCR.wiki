@@ -37,6 +37,9 @@ $ sudo opencr_ld /dev/ttyACM0 115200 ./opencrfw.bin 1
 ```
 opencr_ld.exe COM1 115200 ./opencrfw.bin 1
 ```
+
+실행결과
+
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/downloader_01.png?raw=true)
 
 
