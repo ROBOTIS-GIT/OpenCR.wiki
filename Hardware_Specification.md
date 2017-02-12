@@ -1,5 +1,7 @@
-Hardware Specification
-=====================
+
+
+
+## Specification
 
 
 ### Microcontroller
@@ -51,3 +53,7 @@ Hardware Specification
  * Reset button x 1 (for power reset of board)
  * Power on/off switch x 1
 
+
+## Downloads
+
+ * [Schematic](https://github.com/ROBOTIS-GIT/OpenCR-Hardware/tree/master/Schematic)
