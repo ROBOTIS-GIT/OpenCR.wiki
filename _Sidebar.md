@@ -4,11 +4,10 @@
 
 ###### [[Bootloader]]
 
-###### Downloader
- * [[opencr_ld]] 
+###### [[Downloader]]
 
 
-###### Arduino Support
+###### Arduino
  * [[환경설정]] 
  * [[사용법]]
  * [[사용예제]]
