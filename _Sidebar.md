@@ -1,6 +1,5 @@
 ###### [[Home]]
-###### Hardware
- * [[Specification|Hardware_Specification]]
+###### [[Hardware|Hardware_Specification]]
 
 ###### [[Bootloader]]
 
