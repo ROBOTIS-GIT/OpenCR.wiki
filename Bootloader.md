@@ -44,9 +44,41 @@ OpenCR에 사용된 STM32F746은 내부 플래시 메모리가 1024KB이고, 각
 
 또한 다양한 언어로 생성을 해주기 때문에 포팅하기도 용이한 점이 있다. 
 
-```
 [http://qgroundcontrol.org/mavlink/start](http://qgroundcontrol.org/mavlink/start)
+
+
+### 명령어 구성 
+
 ```
+<?xml version="1.0"?>
+<mavlink>
+        <!--<include>common.xml</include>-->
+        <!-- NOTE: If the included file already contains a version tag, remove the version tag here, else uncomment to enable. -->
+<!--<version>3</version>-->
+<enums>
+</enums>
+<messages>
+ <message id="150" name="ACK">
+  <description></description>
+  <field type="uint8_t"    name="msg_id"></field>
+  <field type="uint16_t"   name="err_code"></field>
+  <field type="uint8_t"    name="length"></field>
+  <field type="uint8_t[16]" name="data"></field>
+ </message>
+</messages>
+      ... 중략 ...
+</mavlink>
+```
+
+최종 정의된 xml 파일은 github에 추가되어 있다. 
+
+```
+https://github.com/ROBOTIS-GIT/OpenCR/blob/master/arduino/opencr_bootloader/common/msg/xml/opencr_msg
+```
+
+정의된 xml파일은 MavLink 유틸리티를 통해서 사용하고자 하는 언어의 명령어 코드로 변환을 해서 사용해야 한다. MavLink는 아래 github에서 소스코드를 내려 받는다. 
+
+
 
 
 
