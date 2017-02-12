@@ -53,7 +53,7 @@ void loop() {
 
 ## Result
 
-[![Everything Is AWESOME](https://img.youtube.com/vi/VTz_iBqisFk/0.jpg)](https://www.youtube.com/watch?v=VTz_iBqisFk)
+[![](https://img.youtube.com/vi/VTz_iBqisFk/0.jpg)](https://www.youtube.com/watch?v=VTz_iBqisFk)
 
 
 
