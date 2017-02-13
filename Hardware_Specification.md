@@ -1,4 +1,4 @@
-## 목차
+## Index
 
  - [Specification](#specification)
  - [Downloads](#downloads)
