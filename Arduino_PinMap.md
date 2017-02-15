@@ -1,14 +1,14 @@
-## 목차
+## Contents
 
- - [아두이노 호환 커넥터](#아두이노-호환-커넥터)
+ - [Arduino compatible connector](#arduino-compatible-connector)
  - [USER LED](#user-led)
  - [Dip Switch](#dip-switch)
  - [GPIO](#gpio)
- - [OLLO 커넥터](#ollo-커넥터)
- - [다이나믹셀 커넥터](#다이나믹셀-커넥터)
+ - [OLLO connector](#ollo-connector)
+ - [Dynamixel connector](#Dynamixel-connector)
  - [Push Switch](#push-switch)
- - [아두이노 기본 핀맵](#아두이노-기본-핀맵)
- - [OpenCR용 추가 핀맵](#opencr용-추가-핀맵)
+ - [Arduino base pin map](#arduino-base-pin-map)
+ - [Additional pinmap for OpenCR](#additional-pinmap-for-opencr)
 
 
 
@@ -18,19 +18,19 @@
 
 
 
-## 아두이노 호환 커넥터
+## Arduino compatible connector
 
-OpenCR은 아두이노 우노와 핀배열이 같은 아두이노 커넥터가 포함되어 있다. 따라서 아두이노 핀맵은 기존의 아두이노 우노와 동일 함으로 아두이노 우노 핀맵을 참고하면 된다.
+OpenCR includes a connector with the same pinout as the Arduino Uno pinmap.
 
-### OpenCR 아두이노 호환 커넥터 
+### OpenCR Arduino compatible connector
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_01.png?raw=true)
 
-### 아두이노 우노 커넥터 핀맵
+### Arduino Uno Connector Pin Map
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_02.png?raw=true)
 
 
 ## USER LED
-OpenCR 추가 LED는 4개로 구성되어 있으며 아두이노 핀 22~25로 매핑되어 있다. 
+The OpenCR additional LEDs consist of four LEDs and are mapped to Arupinopin 22-25.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_03.png?raw=true)
 
@@ -41,17 +41,17 @@ OpenCR 추가 LED는 4개로 구성되어 있으며 아두이노 핀 22~25로 �
 
 
 ## GPIO
-18핀의 일반 GPIO확장 커넥터가 있으며, 해당 커넥터의 핀들도 아두이노의 GPIO핀으로 매핑되어 있다. 아래 핀번호는 아두이노 핀번호이다.
+It has an 18-pin common GPIO expansion connector and is mapped to the GPIO pin of the Arduino. The pin number below is the arduino pin number.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_05.png?raw=true)
 
 
-## OLLO 커넥터 
+## OLLO connector
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_06.png?raw=true)
 
 
-## 다이나믹셀 커넥터 
+## Dynamixel connector 
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_07.png?raw=true)
 
@@ -61,10 +61,10 @@ OpenCR 추가 LED는 4개로 구성되어 있으며 아두이노 핀 22~25로 �
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_08.png?raw=true)
 
 
-## 아두이노 Pin Map
-0~21번까지는 아두이노 우노와 동일한 핀맵이며 그 이후 부터는 OpenCR에 추가된 핀에 대한 매핑이다. 
+## Arduino Pin Map
+The pins 0 to 21 are the same pin as the Arduino Uno, and thereafter they are mapped to the pins added to OpenCR.
 
-### 아두이노 기본 핀맵
+### Arduino base pin map
 Arduino Pin Number | Function | 1 | 2 | 3 
 --- | --- | --- | --- | --- 
 0 | UART RXD | UART6_RX
@@ -90,7 +90,7 @@ Arduino Pin Number | Function | 1 | 2 | 3
 20 | ADC | A4 ||
 21 | ADC | A5 ||
 
-### OpenCR용 추가 핀맵
+### Additional pinmap for OpenCR
 Arduino Pin Number | Function | 1 | 2 | 3 
 --- | --- | --- | --- | --- 
 22 | BDPIN_LED_USER1 ||
