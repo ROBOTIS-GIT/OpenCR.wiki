@@ -1,11 +1,11 @@
 
 ## Overview
-OpenCR 보드에 내장되어 있는 LED 관련 테스트이다. 
+It is a built-in LED test on the OpenCR board.
 
 
 ## Test 
-OpenCR에서 사용 가능한 LED는 5개이며, USER1~4, 그리고 아두이노 기본 13번에 연결되어 있는 LED이다.
-USER1~4번의 아두이노 핀번호는 아래와 같이 정의 되어 있음으로 해당 핀을 High/Low 출력하면 LED가 On/Off 됩니다. 
+There are 5 LEDs available in OpenCR, USER1 ~ 4, and the LED connected to base 13 of Arduino.
+USER1 ~ 4 arduino pin numbers are defined as follows. When the corresponding pin is output as High / Low, the LED turns on / off.
 ```
 #define BDPIN_LED_USER_1        22
 #define BDPIN_LED_USER_2        23
@@ -13,7 +13,7 @@ USER1~4번의 아두이노 핀번호는 아래와 같이 정의 되어 있음으
 #define BDPIN_LED_USER_4        25
 ```
 
-모든 LED를 순차적으로 On했다가 Off하는 코드이다.
+It is a code that sequentially turns on and off all the LEDs.
 
 ```C++
 int led_pin = 13;
