@@ -14,7 +14,7 @@
 
 
 ## 개요
-보드를 초기화 하고 통신을 통해서 펌웨어를 플래시 메모리에 다운로드 하고 실행하는 역할을 수행한다.
+The bootloader is responsible for initializing the board and downloading and executing the firmware into flash memory.
 
 ## 개발환경
 구분 | 내용
