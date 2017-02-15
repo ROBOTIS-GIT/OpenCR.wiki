@@ -1,12 +1,12 @@
 ## 목차
 
- - [개요](#개요)
- - [개발환경](#개발환경)
+ - [Overview](#개요)
+ - [Pre-requisites](#개발환경)
  - [Memory Map](#memory-map)
- - [Pin 사양](#pin-사양)
+ - [Pin Specifications](#pin-사양)
  - [Boot Sequence](#boot-sequence)
- - [통신 프로토콜](#통신-프로토콜)
- - [부트로더 업데이트 ](#부트로더-업데이트)
+ - [Communication protocol](#통신-프로토콜)
+ - [Update Bootloader](#부트로더-업데이트)
 
 
 ***
