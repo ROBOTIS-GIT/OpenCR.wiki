@@ -5,7 +5,7 @@
 
 ###### [[Bootloader]]
  - [Overview](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#%EA%B0%9C%EC%9A%94)
- - [Pre-requisites](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
+ - [Preparations](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#preparations)
  - [Memory Map](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#memory-map)
  - [Pin Specification](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#pin-%EC%82%AC%EC%96%91)
  - [Boot Sequence](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#boot-sequence)
