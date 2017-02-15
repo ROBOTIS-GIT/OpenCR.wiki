@@ -1,7 +1,7 @@
 ## Contents
 
- - [Overview](#개요)
- - [Pre-requisites](#개발환경)
+ - [Overview](#Overview)
+ - [Preparations](#Preparations)
  - [Memory Map](#memory-map)
  - [Pin Specifications](#pin-사양)
  - [Boot Sequence](#boot-sequence)
@@ -16,7 +16,7 @@
 ## Overview
 The bootloader is responsible for initializing the board and downloading and executing the firmware into flash memory.
 
-## Pre-requisites
+## Preparations
 Item| Contents
 ------------ | -------------
 Support OS | Windows, Linux, Mac
