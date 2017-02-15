@@ -1,8 +1,8 @@
 ## Overview
-OpenCR 보드에 내장되어 있는 BUTTON 관련 테스트이다.
+It is a built-in BUTTON test on the OpenCR board.
 
 ## Test
-OpenCR에는 Push스위치 SW1~2와 Dip 스위치 1~2가 있다. 아두이노 핀번호는 아래와 같이 정의 되어 있음으로 해당 핀의 데이터를 입력 받으면 현재 버튼의 상태를 알 수 있다. 
+There are Push switches SW1 ~ 2 and Dip switches 1 ~ 2 in OpenCR. The pin number is defined as below, so you can see the status of the current button when you input the data of that pin.
 
 ```
 #define BDPIN_DIP_SW_1          26
@@ -12,7 +12,7 @@ OpenCR에는 Push스위치 SW1~2와 Dip 스위치 1~2가 있다. 아두이노 �
 ```
 
 
-버튼 입력 상태를 시리얼로 출력을 하는 코드이다.
+It is a code that outputs the button input status in serial.
 
 ```C++
 void setup(){
