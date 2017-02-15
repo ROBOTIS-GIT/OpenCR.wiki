@@ -14,7 +14,7 @@
 
 ###### [[Downloader]]
  - [Overview](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#%EA%B0%9C%EC%9A%94)
- - [Pre-requisites](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
+ - [Preparations](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#preparations)
  - [How to use](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
  - [Examples](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#%EC%82%AC%EC%9A%A9%EC%98%88)
 
