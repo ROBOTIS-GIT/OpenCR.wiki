@@ -1,12 +1,12 @@
 ## Contents
 
- - [Overview](#Overview)
- - [Preparations](#Preparations)
+ - [Overview](#overview)
+ - [Preparations](#preparations)
  - [Memory Map](#memory-map)
- - [Pin Specifications](#pin-사양)
+ - [Pin Specifications](#pin-specifications)
  - [Boot Sequence](#boot-sequence)
- - [Communication protocol](#통신-프로토콜)
- - [Update Bootloader](#부트로더-업데이트)
+ - [Communication protocol](#communication-protocol)
+ - [Update Bootloader](#update-bootloader)
 
 
 ***
@@ -241,19 +241,19 @@ You can update the bootloader using the MCU's DFU mode on the OpenCR board.
 
 
 ### Preparations
-DFU모드로 업데이트 하기위해서는 dfu-util을 설치해야 한다. 
+To update using DFU mode, you need to install dfu-util.
 
 ```
 $ sudo apt-get install dfu-util
 ```
 
-### DFU 모드 실행 
-OpenCR을 DFU모드로 실행하기 위해서는 boot버튼을 누른상태에서 reset 버튼을 누르면 내장된 부트로더에 의해서 DFU모드로 실행된다.
+### Run DFU mode 
+To run OpenCR in DFU mode, press the reset button while holding down the boot button and it will run in DFU mode by the built-in boot loader.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_09.png?raw=true)
 
-### 부트모드 확인
-정상적으로 DFU모드로 되어 있는지 확인을 위해서 lsusb를 실행하면 리스트에 DFU 모드 장치가 표시되게 된다.
+### Check boot mode
+If you run lsusb, you can check if it is in DFU mode. If the MCU is in DFU mode, the DFU device will be displayed after running lsusb.
 
 ```
 $ lsusb
@@ -262,8 +262,8 @@ $ lsusb
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_10.png?raw=true)
 
 
-### 부트로더 업데이트
-부트로더를 빌드한 후에 bin파일이 있는 폴더로 이동 후 dfu-util을 이용해서 업데이트 한다.
+### Update Bootloader
+After building the boot loader, move to the folder where the bin file is located and update it with dfu-util.
 
 ```
 sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D ./opencr_boot.bin
