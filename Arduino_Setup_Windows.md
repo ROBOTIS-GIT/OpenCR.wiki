@@ -21,3 +21,8 @@ zadig를 실행하고 모든 USB장치를 볼수 있도록 List All Devices옵�
 
 OpenCR보드를 DFU모드로 변경하고 STM32 BOOTLOADER를 선택한 다음 WinUSB 드라이버로 설치한다. 
 ![https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_2.png?raw=true](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_2.png?raw=true)
+
+
+## Writting bootloader 
+
+ - [Writting bootloader in Arduino IDE](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Arduino_Setup_Linux#bootloader-writing)
