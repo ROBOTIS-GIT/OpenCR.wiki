@@ -15,5 +15,9 @@ OpenCR의 DFU모드를 이용하여 부트로더를 윈도우즈에서 업로드
 [http://zadig.akeo.ie/](http://zadig.akeo.ie/)
 
 
+zadig를 실행하고 모든 USB장치를 볼수 있도록 List All Devices옵션을 선택한다. 
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_1.png?raw=true)
 
 
+OpenCR보드를 DFU모드로 변경하고 STM32 BOOTLOADER를 선택한 다음 WinUSB 드라이버로 설치한다. 
+![https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_2.png?raw=true](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_2.png?raw=true)
