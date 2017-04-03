@@ -1,15 +1,15 @@
 ## Overview
-OpenCR 보드에 내장되어 있는 BUZZER 관련 테스트이고, 아두이노의 Tone 함수를 이용한다.
+It is a BUZZER related test built in the OpenCR board and uses the Tone function of Arduino.
 
 ## Test
-OpenCR에는 BUZZER가 내장되어 있으며, 주파수에 따라 소리가 달라진다.
-내장된 BUZZER도 아두이노 핀번호로 매핑되어 있으며, 아두이노 핀번호는 아래와 같다. 아두이노의 Tone 함수가 포팅되어 있어서 해당 함수를 이용해서 BUZZER 사용이 가능하다. 
+OpenCR has a built-in BUZZER, and the sound varies depending on the frequency.
+The built-in BUZZER is also mapped to the arduino pin number, and the arduino pin number is as follows. Arduino's Tone function is ported, so you can use BUZZER by using this function.
 
 ```
 #define BDPIN_BUZZER            31
 ```
 
-pitches.h 헤더에 정의되어 있는 음계에 따라 멜로디를 출력한다. 아래 코드는 아두이노 IDE에서 기본 제공되는 예제에서 PIN번호만 OpenCR의 BUZZER로 변경한 것이다.
+It outputs the melody according to the scale defined in the pitches.h header. The following code is a change from OpenCR's BUZZER to only the PIN number in the example provided in the Arduino IDE.
 
 ```C++
 #include "pitches.h"
