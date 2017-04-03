@@ -6,7 +6,7 @@
  - [Pin Specifications](#pin-specifications)
  - [Boot Sequence](#boot-sequence)
  - [Communication protocol](#communication-protocol)
- - [Update Bootloader](#update-bootloader)
+ - [Update Bootloader in Linux](#update-bootloader)
 
 
 ***
