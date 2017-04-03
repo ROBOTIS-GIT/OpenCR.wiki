@@ -6,7 +6,7 @@
  - [Pin Specifications](#pin-specifications)
  - [Boot Sequence](#boot-sequence)
  - [Communication protocol](#communication-protocol)
- - [Update Bootloader in Linux](#update-bootloader)
+ - [Update Bootloader in Linux](#update-bootloader-in-linux)
 
 
 ***
@@ -235,7 +235,7 @@ src | Function folder required for boot loader function
 
 
 
-## Update Bootloader
+## Update Bootloader in Linux
 
 You can update the bootloader using the MCU's DFU mode on the OpenCR board.
 
