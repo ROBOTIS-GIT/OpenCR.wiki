@@ -72,4 +72,4 @@
 
 ### Power Pins
 
-
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_02.png?raw=true)
