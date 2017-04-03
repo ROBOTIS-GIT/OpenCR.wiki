@@ -65,3 +65,6 @@
  * [Schematic](https://github.com/ROBOTIS-GIT/OpenCR-Hardware/tree/master/Schematic)
  * [PCB](https://github.com/ROBOTIS-GIT/OpenCR-Hardware/tree/master/CAD)
 
+
+## Pin Specification
+
