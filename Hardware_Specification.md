@@ -63,3 +63,5 @@
 ## Downloads
  * [BOM](https://github.com/ROBOTIS-GIT/OpenCR-Hardware/tree/master/BOM)
  * [Schematic](https://github.com/ROBOTIS-GIT/OpenCR-Hardware/tree/master/Schematic)
+ * [PCB](https://github.com/ROBOTIS-GIT/OpenCR-Hardware/tree/master/CAD)
+
