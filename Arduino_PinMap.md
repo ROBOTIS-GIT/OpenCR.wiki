@@ -35,6 +35,16 @@ The OpenCR additional LEDs consist of four LEDs and are mapped to Arupinopin 22-
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_03.png?raw=true)
 
 
+Name   | Arduino Pin | Pin Name |
+---    | ---         | ---      |
+USER1  | 22          | BDPIN_LED_USER_1 
+USER2  | 23          | BDPIN_LED_USER_2 
+USER3  | 24          | BDPIN_LED_USER_3 
+USER4  | 25          | BDPIN_LED_USER_4 
+STS    | 36          | BDPIN_LED_STATUS
+Arduino| 13          | LED_BUILTIN    
+
+
 ## Dip Switch
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_04.png?raw=true)
