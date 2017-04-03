@@ -1,20 +1,23 @@
 ## Overview
-OpenCR 보드의 EEPROM 라이브러리 테스트이다.
+
+It is the EEPROM library test of OpenCR board.
+
 
 ## Test
-OpenCR은 EEPROM 메모리가 있지는 않아서, STM32F746에 내장되어 있는 플래시메모리의 일부를 EEPROM으로 에뮬레이션을 한다. 에뮬레이션 방법은 ST사에서 예제로 제공해 주는 방법을 사용하였다.
-EEPROM으로 사용하는 영역은 아래 그림과 같이 0x08010000~0x08020000입니다. 2개의 섹터를 사용한다. 
+
+OpenCR does not have EEPROM memory, so it emulates a part of flash memory built in STM32F746 into EEPROM. The method of emulation was provided by ST as an example.
+The area used as EEPROM is 0x08010000 ~ 0x08020000 as shown below. Two sectors are used.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/ex_eeprom_01.png?raw=true)
 
-데이터 1개를 저장하기 위해서 32비트를 사용하고, 하위16비트는 저장할 데이터이고 상위16비트는 해당 데이터의 주소를 표시한다. 그리고 데이터를 저장할때는 항상 새로운 위치에 저장을 하게 된다. 데이터를 저장하다가 하나의 페이지를 모두 사용했을때 저장된 페이지에서 최신 값들만 새로운 페이지에 복사를 하고 기존 페이지는 삭제를 한다.
-따라서 플래시메모리의 지우기 횟수를 줄여서 쓰기 수명을 늘리게 된다. 
+32 bits are used to store one data, the lower 16 bits are the data to be stored, and the upper 16 bits indicate the address of the corresponding data. When storing data, it is always stored in the new location. When you use one page while saving the data, only the latest values ​​from the saved page are copied to the new page and the existing page is deleted.
+As a result, the number of flash memory erasures is reduced, thereby increasing the write-through life.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/ex_eeprom_02.png?raw=true)
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/ex_eeprom_03.png?raw=true)
 
-EEPROM라이브러리를 사용하기 위해서 헤더를 추가해야 하고, 현재 EEPROM 최대 사이즈는 1KBytes 이다. EEPROM라이브러리는 아두이노에서 지원되는것을 그대로 포팅하였기에 기본 사용방법은 기존의 다른 아두이노 보드에서 사용방법과 동일 하다. 좀더 상세한 사용방법은 아두이노 사이트를 참조하면 된다. 
+To use the EEPROM library, a header must be added, and the maximum size of the current EEPROM is 1 KBytes. Since the EEPROM library has ported what is supported in Arduino, the basic usage method is the same as that used in other existing Arduino boards. For more information on how to use it, please refer to the Adunion site.
 
 [https://www.arduino.cc/en/Reference/EEPROM](https://www.arduino.cc/en/Reference/EEPROM)
 
