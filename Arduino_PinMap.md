@@ -49,6 +49,11 @@ Arduino| 13          | LED_BUILTIN
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_04.png?raw=true)
 
+Arduino Pin | Pin Name |
+---         | ---      |
+26          | BDPIN_DIP_SW_1           
+27          | BDPIN_DIP_SW_2    
+
 
 ## GPIO
 It has an 18-pin common GPIO expansion connector and is mapped to the GPIO pin of the Arduino. The pin number below is the arduino pin number.
