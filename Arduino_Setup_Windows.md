@@ -55,7 +55,7 @@ The value of COM1 may be different depending on the environment connected to the
 
 
 
-# Update Bootloader in Linux
+# Update Bootloader in Windows
 
 
 ## Install WinUSB Driver
