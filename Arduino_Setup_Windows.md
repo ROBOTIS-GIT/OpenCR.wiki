@@ -74,6 +74,24 @@ Change the OpenCR board to DFU mode, select STM32 BOOTLOADER, and install it wit
 
 
 
-## Writting bootloader 
+## Bootloader writing
+The STM32F7xx, which is used for the main MCU on the OpenCR board, supports DFU(Device Firmware Upgrade). This enables the built-in bootloader of the MCU by itself to boot the DFU protocol by using USB, primarily for the bootloader initialization, the recovery mode, and the bootloader update. The biggest advantage to let the users be able to use bootloader with USB but no other JTAG equipment. Write the firmware by using the DFU mode which is embedded in MCU without writing / debugging equipment, such as STLink.
 
- - [Writting bootloader in Arduino IDE](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Arduino_Setup_Linux#bootloader-writing)
+### Programmer Setting
+
+Select Tools → DFU-UTIL
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide7.png)
+
+
+### Run DFU mode.
+Press the Reset button while the Boot button is being pushed. This activates the DFU mode.
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide8.png)
+
+### Download the bootloader.
+
+Click Tools → Burn Bootloader to download the bootloader.
+
+![](http://turtlebot3.readthedocs.io/en/latest/_images/ide9.png)
+
