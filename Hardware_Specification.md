@@ -83,3 +83,18 @@
 ### UART Pins
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_04.png?raw=true)
+
+
+### OLLO Pins
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_05.png?raw=true)
+
+
+### JTAG Pins
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_06.png?raw=true)
+
+
+### GPIO Pins
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_07.png?raw=true)
