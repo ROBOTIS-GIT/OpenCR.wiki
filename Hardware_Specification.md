@@ -73,3 +73,13 @@
 ### Power Pins
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_02.png?raw=true)
+
+
+### Dynamixel Pins
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_03.png?raw=true)
+
+
+### UART Pins
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_04.png?raw=true)
