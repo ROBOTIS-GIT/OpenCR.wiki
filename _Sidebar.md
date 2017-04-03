@@ -10,7 +10,7 @@
  - [Pin Specification](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#pin-specification)
  - [Boot Sequence](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#boot-sequence)
  - [Communication protocol](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#communication-protocol)
- - [Update Bootloader](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#update-bootloader)
+ - [Update Bootloader in Linux](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#update-bootloader-in-linux)
 
 ###### [[Downloader]]
  - [Overview](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#overview)
