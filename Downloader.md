@@ -55,4 +55,6 @@ opencr_ld.exe COM1 115200 ./opencrfw.bin 1
 
 
 
-  
+## Download the executable file
+
+https://github.com/ROBOTIS-GIT/OpenCR/tree/master/arduino/opencr_arduino/tools/opencr_tools_1.0.0  
