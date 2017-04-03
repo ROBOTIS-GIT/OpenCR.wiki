@@ -1,15 +1,15 @@
 ## Overview
-OpenCR 보드의 아두이노핀에서 PWM 출력 테스트이다.
+This is the PWM output test from the Arundin pin of the OpenCR board.
 
 
 ## Test
 
-OpenCR은 아두이노 우노와 동일한 핀 구성을 가지고 있다. 또한 PWM 출력도 동일한 포트에 매핑되어 있다. 따라서 아두이노 우노와 동일하게 analogWrite를 이용해서 해당 포트로 PWM 듀티비를 출력하면 되는데, 분해능은 8비트 임으로 0~255까지이고, 주파수는 50Khz이다.
+OpenCR has the same pin configuration as Arduino Uno. The PWM output is also mapped to the same port. Therefore, analogueWrite is used to output the PWM duty ratio to the corresponding ports. The resolution is 8 bits, from 0 to 255, and the frequency is 50 KHz.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/exam_pwm_01.png?raw=true)
 
 
-6개의 모든 핀에 PWM 출력을 하는 예제이다.
+This is an example of PWM output on all six pins.
 
 ```C++
 int pwm_pins[6] = { 3, 5, 6, 9, 10, 11 };
