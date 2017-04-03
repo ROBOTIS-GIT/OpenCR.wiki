@@ -2,6 +2,9 @@
 ###### [[Hardware|Hardware_Specification]]
  - [Specification](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#specification)
  - [Downloads](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#downloads)
+ - [Pin Specification](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#pin-specification)
+
+
 
 ###### [[Bootloader]]
  - [Overview](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#overview)
