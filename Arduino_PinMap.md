@@ -25,9 +25,30 @@ OpenCR includes a connector with the same pinout as the Arduino Uno pinmap.
 ### OpenCR Arduino compatible connector
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_01.png?raw=true)
 
-### Arduino Uno Connector Pin Map
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_02.png?raw=true)
-
+Arduino Pin Number | Function | 1 | 2 | 3 
+--- | --- | --- | --- | --- 
+0 | UART RXD | UART6_RX
+1 | UART TXD | UART6 TX
+2 | |||EXTI_0
+3 | PWM | TIM3_CH1 ||EXTI_1
+4 | |||EXTI_2
+5 | PWM|TIM1_CH1 ||
+6 | PWM|TIM2_CH3||
+7 | |||EXTI_3
+8 | |||EXTI_4
+9 | PWM | TIM9_CH2 ||
+10 | PWM/NSS | TIM11_CH1 | SPI2_NSS |
+11 | PWM/MOSI | TIM12_CH2 | SPI2_MOSI |
+12 | MISO ||SPI2_MISO |
+13 | SCK ||SPI2_SCK |
+14 | SDA ||I2C1_SDA |
+15 | SCL ||I2C1_SCL|
+16 | ADC | A0 ||
+17 | ADC | A1 ||
+18 | ADC | A2 ||
+19 | ADC | A3 ||
+20 | ADC | A4 ||
+21 | ADC | A5 ||
 
 ## USER LED
 The OpenCR additional LEDs consist of four LEDs and are mapped to Arupinopin 22-25.
