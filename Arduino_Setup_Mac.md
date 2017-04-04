@@ -35,7 +35,7 @@ After Arduino IDE is run, click File → Preferences in the top menu of the IDE.
 ```
 https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json
 ```
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide1.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_03.png?raw=true)
 
 
 ### Install the OpenCR package via Boards Manager
