@@ -62,7 +62,7 @@ The value of /dev/cu.usbmodem1411 may be different depending on the environment 
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_06.png?raw=true)
 
-(TODO : the programmer in the picture should be changed into not the AVRISP mkll)
+
 
 
 
