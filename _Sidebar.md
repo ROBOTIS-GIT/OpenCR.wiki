@@ -15,6 +15,8 @@
  - [Communication protocol](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#communication-protocol)
  - [Update Bootloader in Linux](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#update-bootloader-in-linux)
  - [Update Bootloader in Windows](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Arduino_Setup_Windows#update-bootloader-in-windows)
+ - [Firmware Recovery mode](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Bootloader#firmware-recovery-mode)
+
 
 ###### [[Downloader]]
  - [Overview](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Downloader#overview)
