@@ -18,18 +18,8 @@ Download the latest version of Arduino IDE from the official arduino homepage, a
 
 [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 
-Then, extract the downloaded file to the desired folder and execute the installation file from the terminal. In this case, the example shown below makes the folder tools in the user’s top folder (~/). This folder will act as the Arduino IDE folder.
-```
-cd ~/tools/arduino-1.16.0
-./install.sh
-```
+Then, extract the downloaded file to the desired folder and execute the installation file from the terminal. 
 
-Set the file path of installed Arduino IDE as an absolute path named PATH in the bashrc file. Here recommends to use gedit editor. (Use another editor, if necessary.) Finally, source it to apply the changes.
-```
-gedit ~/.bashrc
-export PATH=$PATH:$HOME/tools/arduino-1.16.0
-source ~/.bashrc
-```
 
 ## Run the Arduino IDE
 
