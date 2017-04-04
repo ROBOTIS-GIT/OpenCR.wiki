@@ -279,6 +279,8 @@ If the wrong firmware is downloaded and the board freezes or does not work, you 
 
 To execute the boot loader, hold down PUSH SW2 on the board and press the reset button to execute the boot loader. When the boot loader is running, the STATUS LED blinks every 100ms.
 
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_20.PNG?raw=true)
+
 You can download the normal firmware while the boot loader is running.
 
 
