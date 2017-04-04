@@ -251,7 +251,7 @@ $ sudo apt-get install dfu-util
 ### Run DFU mode 
 To run OpenCR in DFU mode, press the reset button while holding down the boot button and it will run in DFU mode by the built-in boot loader.
 
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_09.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_18.png?raw=true)
 
 ### Check boot mode
 If you run lsusb, you can check if it is in DFU mode. If the MCU is in DFU mode, the DFU device will be displayed after running lsusb.
@@ -265,12 +265,11 @@ $ lsusb
 
 ### Update Bootloader
 After building the boot loader, move to the folder where the bin file is located and update it with dfu-util.
-To enter DFU mode, hold down the BOOT0 pin and press the reset button.
 
 ```
 sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D ./opencr_boot.bin
 ```
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_18.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_11.png?raw=true)
 
 
 
