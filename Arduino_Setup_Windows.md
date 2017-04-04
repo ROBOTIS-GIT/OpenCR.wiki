@@ -96,7 +96,7 @@ Click Tools → Burn Bootloader to download the bootloader.
 ![](http://turtlebot3.readthedocs.io/en/latest/_images/ide9.png)
 
 
-## Recovery mode 
+## Firmware Recovery mode 
 
 If the wrong firmware is downloaded and the board freezes or does not work, you must force the boot loader to run and download the normal firmware.
 
