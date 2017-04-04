@@ -5,10 +5,7 @@
  - [Dip Switch](#dip-switch)
  - [GPIO](#gpio)
  - [OLLO connector](#ollo-connector)
- - [Dynamixel connector](#Dynamixel-connector)
  - [Push Switch](#push-switch)
- - [Arduino base pin map](#arduino-base-pin-map)
- - [Additional pinmap for OpenCR](#additional-pinmap-for-opencr)
 
 
 
