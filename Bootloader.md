@@ -31,16 +31,16 @@ The STM32F746 used in OpenCR has an internal flash memory of 1024KB, and each ar
 
 ## Pin Specifications
 
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_02.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_19.PNG?raw=true)
 
 
 * USB Port
- - Connected to PC and recognized as serial port
- - A communication cable for downloading firmware through the bootloader.
+  - Connected to PC and recognized as serial port
+  - A communication cable for downloading firmware through the bootloader.
 
 * PUSH SW2
- - Press and hold the button when the power is on or reset to execute the bootloader
- - If the button is not pressed when the power is turned on, the bootloader is executed. If the firmware is in the flash memory, the bootloader executes the firmware.
+  - Press and hold the button when the power is on or reset to execute the bootloader
+  - If the button is not pressed when the power is turned on, the bootloader is executed. If the firmware is in the flash memory, the bootloader executes the firmware.
 
 
 ## Boot Sequence
