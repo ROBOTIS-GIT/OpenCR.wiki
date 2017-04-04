@@ -1,7 +1,5 @@
 ## Contents
 
- - [USB port settings](#usb-port-settings)
- - [Compiler Settings](#compiler-settings)
  - [Install the Arduino IDE](#install-the-arduino-ide)
  - [Run the Arduino IDE](#run-the-arduino-ide)
  - [Porting the OpenCR board to the Arduino IDE](#porting-the-opencr-board-to-the-arduino-ide)
@@ -12,22 +10,6 @@
 ***
 
 
-
-
-## USB port settings
-Make the OpenCR USB port be able to upload the Arduino IDE program without root permission.
-```
-wget https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/99-opencr-cdc.rules
-sudo cp ./99-opencr-cdc.rules /etc/udev/rules.d/
-sudo udevadm control --reload-rules
-```
-
-
-## Compiler Settings
-Since the OpenCR libraries is built for 32 bit platform, 64 bit PC needs the 32 bit compiler relevants for the ArduinoIDE.
-```
-sudo apt-get install libncurses5-dev:i386
-```
 
 
 ## Install the Arduino IDE
