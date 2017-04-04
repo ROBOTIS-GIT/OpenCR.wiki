@@ -7,6 +7,7 @@
  - [Boot Sequence](#boot-sequence)
  - [Communication protocol](#communication-protocol)
  - [Update Bootloader in Linux](#update-bootloader-in-linux)
+ - [Firmware Recovery mode](#firmware-recovery-mode)
 
 
 ***
@@ -272,7 +273,13 @@ sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D ./opencr_boot.bin
 
 
 
+## Firmware Recovery mode 
 
+If the wrong firmware is downloaded and the board freezes or does not work, you must force the boot loader to run and download the normal firmware.
+
+To execute the boot loader, hold down PUSH SW2 on the board and press the reset button to execute the boot loader. When the boot loader is running, the STATUS LED blinks every 100ms.
+
+You can download the normal firmware while the boot loader is running.
 
 
 
