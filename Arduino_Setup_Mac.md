@@ -74,7 +74,7 @@ The STM32F7xx, which is used for the main MCU on the OpenCR board, supports DFU(
 
 Select Tools → DFU-UTIL
 
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide7.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_07.png?raw=true)
 
 
 ### Run DFU mode.
@@ -86,7 +86,7 @@ Press the Reset button while the Boot button is being pushed. This activates the
 
 Click Tools → Burn Bootloader to download the bootloader.
 
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide9.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_08.png?raw=true)
 
 
 
