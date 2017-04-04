@@ -265,6 +265,7 @@ $ lsusb
 
 ### Update Bootloader
 After building the boot loader, move to the folder where the bin file is located and update it with dfu-util.
+To enter DFU mode, hold down the BOOT0 pin and press the reset button.
 
 ```
 sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D ./opencr_boot.bin
