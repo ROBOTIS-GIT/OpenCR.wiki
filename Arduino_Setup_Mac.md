@@ -40,9 +40,10 @@ https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_relea
 
 ### Install the OpenCR package via Boards Manager
 Click Tools → Board → Boards Manager.
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide2.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_04.png?raw=true)
 
 Type OpenCR into the textbox to find the OpenCR by ROBOTIS package. After it finds out, click Install.
+
 ![](http://turtlebot3.readthedocs.io/en/latest/_images/ide3.png)
 
 After the installation, “INSTALLED” will be appeared.
