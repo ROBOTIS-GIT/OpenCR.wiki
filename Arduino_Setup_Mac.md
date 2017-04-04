@@ -18,16 +18,14 @@ Download the latest version of Arduino IDE from the official arduino homepage, a
 
 [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 
-Then, extract the downloaded file to the desired folder and execute the installation file from the terminal. 
-
 
 ## Run the Arduino IDE
 
-To run the Arduino IDE on Linux platform, type into the terminal as follows.
-```
-arduino
-```
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide0.png)
+To run the Arduino IDE on Mac platform, click the Arduino IDE icon as follows.
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_01.png?raw=true)
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_02.png?raw=true)
 
 
 ## Porting the OpenCR board to the Arduino IDE
