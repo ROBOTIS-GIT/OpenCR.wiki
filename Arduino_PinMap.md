@@ -106,16 +106,11 @@ Pin Number | Arduino Pin | Pin Name      |Pin Number |Arduino Pin | Pin Name   |
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_06.png?raw=true)
 
 
-## Dynamixel connector 
-
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_07.png?raw=true)
-
-
 ## Push Switch
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_08.png?raw=true)
 
 
-## Arduino Pin Map
+
 
 
