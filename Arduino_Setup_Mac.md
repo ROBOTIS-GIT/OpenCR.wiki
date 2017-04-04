@@ -50,28 +50,21 @@ After the installation, “INSTALLED” will be appeared.
 ![](http://turtlebot3.readthedocs.io/en/latest/_images/ide4.png)
 
 See if OpenCR Board is now on the list of Tools → Board. Click this to import the OpenCR Board source.
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide5.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_05.png?raw=true)
 
 ### Port setting
 This step shows the port setting for the program uploads. The OpenCR should be connected to the PC and the OpenCR via the USB ports.
 
-Select Tools → Port → /dev/ttyACM0.
+Select Tools → Port → /dev/cu.usbmodem1411
 ```
-The value of /dev/ttyACM0 may be different depending on the environment connected to the PC.
+The value of /dev/cu.usbmodem1411 may be different depending on the environment connected to the PC.
 ```
 
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide6.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_mac_06.png?raw=true)
 
 (TODO : the programmer in the picture should be changed into not the AVRISP mkll)
 
 
-
-## Modemmanager removal
-
-After programming with the Arduino IDE and uploading the program to the OpenCR, the OpenCR will be restarted and be reconnected. At the same moment, the modem-related packages of the Linux will send the AT command to manage the device. Thus indicates an connection error on the OpenCR, so this step should be done previously.
-```
-sudo apt-get purge modemmanager
-```
 
 
 ## Bootloader writing
