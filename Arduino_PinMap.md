@@ -110,7 +110,10 @@ Pin Number | Arduino Pin | Pin Name      |Pin Number |Arduino Pin | Pin Name   |
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/arduino_pinmap_08.png?raw=true)
 
-
+Arduino Pin | Pin Name |
+---         | ---      |
+34          | BDPIN_PUSH_SW_1           
+35          | BDPIN_PUSH_SW_2  
 
 
 
