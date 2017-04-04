@@ -269,7 +269,7 @@ After building the boot loader, move to the folder where the bin file is located
 ```
 sudo dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D ./opencr_boot.bin
 ```
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_11.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_18.png?raw=true)
 
 
 
