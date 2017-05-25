@@ -58,3 +58,10 @@ File->Save를 선택한다.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_05.PNG?raw=true)
 
+제공되는 예제는 Read-Only이기 때문에 새로운 파일로 저장하기 위해서 OK를 선택한다. 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_06.PNG?raw=true)
+
+원하는 폴더에 새로운 이름으로 저장하고 편집하면된다. 편집이 완료하면 펌웨어를 빌드하고 다운로드 하는 과정을 다시 반복하면 된다. 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_07.PNG?raw=true)
