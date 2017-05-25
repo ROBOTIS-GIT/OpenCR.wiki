@@ -23,10 +23,11 @@ OpenCR은 Arduino IDE를 통해서 개발하고 펌웨어를 다운로드하기�
 *  [Install Arduino IDE and OpenCR](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Arduino_Setup_Linux)
 
 
-## Memory Map
-The STM32F746 used in OpenCR has an internal flash memory of 1024KB, and each area is defined as follows. The bootloader is located at the lowest address in the flash memory and the bootloader is first executed when the power is turned on and reset.
+## OP3 기본 펌웨어 다운로드
+OpenCR의 펌웨를 업데이트를 하기위해서는 아래 그림과 같이 OP3의 앞면 커버를 열고 USB를 PC에 연결한다.  
 
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_01.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_01.png?raw=true)
+
 
 
 ## Pin Specifications
