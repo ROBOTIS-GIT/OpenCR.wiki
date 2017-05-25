@@ -46,20 +46,15 @@ Arduino IDE의 Examples에서 OP3용 펌웨어를 선택한다.
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_03.png?raw=true)
 
 
-port
-  - A communication cable for downloading firmware through the bootloader.
+## OP3 펌웨어 편집하기
+OpenCR의 기본 예제로 제공되는 펌웨어는 Read-Only 형태로 만약 편집을 하고자 한다면 새로운 폴더로 저장 후에 작업을 진행해야 한다. 
 
-* PUSH SW2
-  - Press and hold the button when the power is on or reset to execute the bootloader
-  - If the button is not pressed when the power is turned on, the bootloader is executed. If the firmware is in the flash memory, the bootloader executes the firmware.
+우선 OP3 예제를 연다. 
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_02.png?raw=true)
 
 
-## Boot Sequence
+File->Save를 선택한다. 
 
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_03.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_05.PNG?raw=true)
 
-If the board is powered on or reset, if the SW2 button is pressed, it waits for commands from the PC in the boot loader state. If the SW2 button is not pressed, jump to the firmware if the firmware exists in the firmware area of ​​the flash memory and execute it.
-
-## Communication protocol
-
-### MavLink
