@@ -48,4 +48,4 @@ Since the example provided is Read-Only, select OK to save it as a new file.
 
 Save it to a new folder and edit it. Once editing is complete, repeat the process of building and downloading the firmware.
 
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/ope_09.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_09.png?raw=true)
