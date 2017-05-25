@@ -29,9 +29,11 @@ OpenCR의 펌웨를 업데이트를 하기위해서는 아래 그림과 같이 O
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_01.png?raw=true)
 
 USB를 연결한 후에 Arduino IDE에서 OpenCR이 연결된 포트로 변경한다. 
+
 ![](https://camo.githubusercontent.com/718a761491631c1b84dbcfd3c7d34bcedff8e94c/687474703a2f2f747572746c65626f74332e72656164746865646f63732e696f2f656e2f6c61746573742f5f696d616765732f696465362e706e67)
 
 Arduino IDE의 Examples에서 OP3용 펌웨어를 선택한다. 
+
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_02.png?raw=true)
 
 
