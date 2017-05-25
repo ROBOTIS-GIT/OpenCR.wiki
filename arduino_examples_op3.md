@@ -1,19 +1,3 @@
-## Contents
-
- - [Overview](#overview)
- - [Preparations](#preparations)
- - [Memory Map](#memory-map)
- - [Pin Specifications](#pin-specifications)
- - [Boot Sequence](#boot-sequence)
- - [Communication protocol](#communication-protocol)
- - [Update Bootloader in Linux](#update-bootloader-in-linux)
- - [Firmware Recovery mode](#firmware-recovery-mode)
-
-
-***
-
-
-
 ## Overview
 휴머노이노 로봇인 OP3에 전원 및 센서 제어용으로 OpenCR이 사용된다. OP3를 위한 OpenCR의 펌웨어가 변경되었을 경우에는 아래 절차를 따라서 업데이트 하면 된다. 
 
