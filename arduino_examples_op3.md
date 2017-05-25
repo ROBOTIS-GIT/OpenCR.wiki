@@ -20,7 +20,7 @@
 ## Preparations
 OpenCR은 Arduino IDE를 통해서 개발하고 펌웨어를 다운로드하기때문에 사전에 Arduino IDE를 설치하고 OpenCR 보드 패키지도 같이 설치해야 한다. 다음 링크 문서를 통해 설치한다. 
 
-* Install Arduino IDE and OpenCR 
+*  [Install Arduino IDE and OpenCR](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Arduino_Setup_Linux)
 
 
 ## Memory Map
