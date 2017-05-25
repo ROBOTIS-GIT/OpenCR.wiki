@@ -28,15 +28,9 @@ OpenCR의 펌웨를 업데이트를 하기위해서는 아래 그림과 같이 O
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_01.png?raw=true)
 
+![](https://camo.githubusercontent.com/718a761491631c1b84dbcfd3c7d34bcedff8e94c/687474703a2f2f747572746c65626f74332e72656164746865646f63732e696f2f656e2f6c61746573742f5f696d616765732f696465362e706e67)
 
-
-## Pin Specifications
-
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/bootloader_19.PNG?raw=true)
-
-
-* USB Port
-  - Connected to PC and recognized as serial port
+port
   - A communication cable for downloading firmware through the bootloader.
 
 * PUSH SW2
