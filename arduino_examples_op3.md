@@ -41,6 +41,7 @@ Arduino IDE의 Examples에서 OP3용 펌웨어를 선택한다.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_02.png?raw=true)
 
+다음 그림의 빨간색 원형을 표시한 Arduino IDE의 아이콘을 클릭하면 펌웨어를 빌드하고 다운로드 한다. 다운로드가 완료되면 자동으로 펌웨어가 실행된다.
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/op3_03.png?raw=true)
 
