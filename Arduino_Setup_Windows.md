@@ -87,7 +87,7 @@ Select Tools → DFU-UTIL
 ### Run DFU mode.
 Press the Reset button while the Boot button is being pushed. This activates the DFU mode.
 
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide8.png)
+![](http://turtlebot3.robotis.com/en/latest/_images/opencr_button_for_dfu.png)
 
 ### Download the bootloader.
 
