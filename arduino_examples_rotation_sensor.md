@@ -1,6 +1,7 @@
 ## Overview
 It is a built-in rotation sensor test on the OpenCR board.
 
+![](http://cafefiles.naver.net/MjAxNzAzMDJfNzgg/MDAxNDg4NDI5NDUxNzgx.nzyQ-CwoEiaaKfhNKNsr5ZcsuXc8iayhlhajk2RHqnYg.gLII-64BR55-Ia5B73-gsOMwhTgx8gc1ZNUD7n8-GWgg.PNG.rlaqhrud852/DRF0058_pin.png)
 
 ## Test 
 
