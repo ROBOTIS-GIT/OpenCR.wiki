@@ -3,6 +3,10 @@ It is a built-in joystic test on the OpenCR board.
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzAzMDNfMjA2/MDAxNDg4NTI0NTc1NTg2.iPSLtH-op-7deCDmUUXpB8wSthCgvNGwjf2agESo-_8g.2xuF9kYHa0RMdOO7oP2H-A-M4I1gS-k04C3TPV8lP8Mg.PNG.rlaqhrud852/G3151_new.png?type=w740)
 
+Interface Type:Analog
+
+Three axis (X,Y,Z(button))
+
 ## Test 
 This time, the test to try with Joystic is to get the output value according to the input.
 We will look at the X Y Z values ​​that change depending on how we move.
