@@ -37,6 +37,7 @@
  * [[PWM|arduino_examples_pwm]]
  * [[EEPROM|arduino_examples_eeprom]]
  * [[OP3|arduino_examples_op3]]
+ * [[SENSOR|arduino_examples_sensor]]
 
 
 
