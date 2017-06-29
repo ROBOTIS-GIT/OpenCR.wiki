@@ -3,6 +3,14 @@ It is a built-in rotation sensor test on the OpenCR board.
 
 ![](http://cafefiles.naver.net/MjAxNzAzMDJfNzgg/MDAxNDg4NDI5NDUxNzgx.nzyQ-CwoEiaaKfhNKNsr5ZcsuXc8iayhlhajk2RHqnYg.gLII-64BR55-Ia5B73-gsOMwhTgx8gc1ZNUD7n8-GWgg.PNG.rlaqhrud852/DRF0058_pin.png)
 
+Operating Voltage: +3.3-5V DC
+
+Signal Type: analog signal
+
+Interface Mode: Gravity interface (PH2.0-3)
+
+Rotation Angle: 3600 degrees
+
 ## Test 
 
 Since the rotation sensor is an analog sensor, the output value varies depending on the degree of rotation.
