@@ -1,6 +1,8 @@
 ## Overview
 It is a built-in ambient light sensor test on the OpenCR board.
 
+[ambient light sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Ambient_Light_Sensor_SKU:DFR0026#Application)
+
 ![](https://www.dfrobot.com/wiki/images/3/31/DFR0026_Diagram.png)  GREEN:SIGNAL  RED:VCC  BLACK:GND
 
 Supply Voltage : 3.3V to 5V 
