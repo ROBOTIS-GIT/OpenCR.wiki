@@ -1,5 +1,5 @@
 ## Overview
-It is a built-in ambient light sensor test on the OpenCR board.
+It is a built-in rotation sensor test on the OpenCR board.
 
 
 ## Test 
