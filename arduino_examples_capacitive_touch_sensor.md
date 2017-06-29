@@ -26,7 +26,7 @@ Tilt sensor is a digital sensor, signal of sensor is connected to D0 of OpenCR.
 #define BDPIN_LED_USER_4        25
 ```
 
-It is a code that sequentially turns on and off all the LEDs.
+TODO
 
 ```C++
 
