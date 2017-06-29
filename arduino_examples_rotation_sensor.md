@@ -75,6 +75,5 @@ void loop()
 
 ## Result
 
-.. raw:: html
+[![](https://img.youtube.com/vi/z2AbTL7R6rg/0.jpg)](https://youtu.be/z2AbTL7R6rg?list=PLRG6WP3c31_VTd-u90LVXaT1B8NMjCSoj)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/eqZsd12g0VI?list=PLRG6WP3c31_VTd-u90LVXaT1B8NMjCSoj" frameborder="0" allowfullscreen></iframe>
