@@ -1,13 +1,17 @@
 ## Overview
 It is capacitive touch sensor test on the OpenCR board.
 
-[capacitive touch sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Capacitive_Touch_Sensor_SKU:DFR0030)
+![](http://cafefiles.naver.net/MjAxNzAzMDJfNjAg/MDAxNDg4NDM4NTk0NjE4.FoTULW1LnGPWnuh-ltmoRydkbiQlgh__PvBMi4Zjr6Eg.sivx1oXJmnBvqmu9UdxzETAwFoJ0gwH7YCokWcnJm-og.JPEG.rlaqhrud852/541px-Touch_Sensor_Connection_Diagram.png)
 
-![](http://cafefiles.naver.net/MjAxNzAzMDJfNjAg/MDAxNDg4NDM4NTk0NjE4.FoTULW1LnGPWnuh-ltmoRydkbiQlgh__PvBMi4Zjr6Eg.sivx1oXJmnBvqmu9UdxzETAwFoJ0gwH7YCokWcnJm-og.JPEG.rlaqhrud852/541px-Touch_Sensor_Connection_Diagram.png) GREEN : SIGNAL RED : VCC BLACK : GND
+* PIN OUT
+  - GREEN : SIGNAL
+  - RED : VCC
+  - BLACK : GND
 
-Supply Voltage: 3.3V to 5V
-
-Interface: Digital
+* SPECIFICATION
+  - [capacitive touch sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Capacitive_Touch_Sensor_SKU:DFR0030)
+  - Supply Voltage: 3.3V to 5V 
+  - Interface: Digital
 
 ## Test 
 
