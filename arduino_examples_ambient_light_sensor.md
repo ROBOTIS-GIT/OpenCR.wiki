@@ -11,7 +11,6 @@ Responsive time : 15us
 
 Interface : Analog 
 
-Size : 22x30mm 
 
 ## Test 
 LED turns off/on sequentially depending on the light received by the sensor.
