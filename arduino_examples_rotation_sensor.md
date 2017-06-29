@@ -23,7 +23,7 @@ The signal pin is connected to A0 of OpenCR.
 #define BDPIN_LED_USER_4        25
 ```
 
-It is a code that sequentially turns on and off all the LEDs.
+TODO
 
 ```C++
 
