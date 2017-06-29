@@ -11,14 +11,13 @@ Supply Voltage : 3.3V to 5V
 
 Illumination range : 1 Lux to 6000 Lux 
 
-Responsive time : 15us 
-
 Interface : Analog 
 
 
 ## Test 
 LED turns off/on sequentially depending on the light received by the sensor.
 LED turns off in bright place. If it is dark place, the LED turns on.
+This sensor is an analog sensor, connect it to port A0. 
 
 ```
 #define BDPIN_LED_USER_1     23
