@@ -4,9 +4,9 @@ It is ambient light sensor test on the OpenCR board.
 ![](https://www.dfrobot.com/wiki/images/3/31/DFR0026_Diagram.png)  
 
 * PIN OUT
-  - Green:signal
-  - Red:vcc
-  - Black:gnd
+  - Green : Signal
+  - Red : Vcc
+  - Black : Gnd
 
 * SPECIFICATION
   - [ambient light sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Ambient_Light_Sensor_SKU:DFR0026#Application)
