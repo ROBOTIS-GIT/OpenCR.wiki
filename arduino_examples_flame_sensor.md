@@ -22,8 +22,8 @@ If the output exceeds 800, led will turn on.
 Signal is connected to A0 of Arduino.
 
 ```
-#define BDPIN_LED_USER_1        22
-#define flame 0
+#define BDPIN_LED_USER_1 22
+#define flame            0
 ```
 
 It is a code that sequentially turns on and off all the LEDs.
