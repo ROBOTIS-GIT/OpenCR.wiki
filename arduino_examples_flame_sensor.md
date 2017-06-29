@@ -4,16 +4,16 @@ It is flame sensor test on the OpenCR board.
 ![](http://cafefiles.naver.net/MjAxNzAzMDZfMTQw/MDAxNDg4NzgxMDEzNjU5.U_-8ZkbAVUUeuHxKkHKwBe_tHtzcsIfXqIsoGVnahiwg.twvY1yjRGhfqPXmEC2gk0YaAtgqVsi6znTS76zyp4T0g.JPEG.rlaqhrud852/DFR0076_Diagram_en.png)
 
 * PIN OUT
-  - BLUE : SIGNAL
-  - RED : VCC 
-  - BLACK : GND
+  - Blue : Signal
+  - Red : Vcc 
+  - Black : Gnd
 
 * SPECIFICATION
   - [flame sensor specification](https://www.dfrobot.com/wiki/index.php/Flame_sensor_SKU:_DFR0076)
-  - Detection range: 20cm (4.8V) ~ 100cm (1V)
+  - Detection range : 20cm(4.8V) ~ 100cm(1V)
   - Rang of Spectral Bandwidth : 760nm to 1100nm
-  - Supply Voltage: 3.3V to 5V 
-  - Interface: Analog
+  - Supply Voltage : 3.3V to 5V 
+  - Interface : Analog
 
 ## Test 
 
