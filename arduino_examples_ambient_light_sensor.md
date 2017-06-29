@@ -3,53 +3,52 @@ It is a built-in ambient light sensor test on the OpenCR board.
 
 
 ## Test 
-There are 5 LEDs available in OpenCR, USER1 ~ 4, and the LED connected to base 13 of Arduino.
-USER1 ~ 4 arduino pin numbers are defined as follows. When the corresponding pin is output as High / Low, the LED turns on / off.
+LED turns off/on sequentially depending on the light received by the sensor.
+LED turns off in bright place. If it is dark place, the LED turns on.
+
 ```
-#define LED_USER_2        23
-#define LED_USER_3        24
-#define LED_USER_4        25
+#define BDPIN_LED_USER_1     23
+#define BDPIN_LED_USER_2     24
+#define BDPIN_LED_USER_3     25
 ```
 
-It is a code that sequentially turns on and off all the LEDs.
+It is a code that turns on/off the LED depending on the brightness of light changes.
 
 ```C++
-#define LOW 1
-#define HIGH 0
 
 void setup()
 {
   Serial.begin(9600);
-  pinMode(23, OUTPUT);
-  pinMode(24, OUTPUT);
-  pinMode(25, OUTPUT);
+  pinMode(BDPIN_LED_USER_1, OUTPUT);
+  pinMode(BDPIN_LED_USER_2, OUTPUT);
+  pinMode(BDPIN_LED_USER_3, OUTPUT);
 }
 
 void loop()
 {
   if(analogRead(0)<200)
   {
-    digitalWrite(23, HIGH);
-    digitalWrite(24, HIGH);
-    digitalWrite(25, HIGH);
+    digitalWrite(BDPIN_LED_USER_1, LOW);
+    digitalWrite(BDPIN_LED_USER_2, LOW);
+    digitalWrite(BDPIN_LED_USER_3, LOW);
   }
   else if(analogRead(0)>200 && analogRead(0)<300)
   {
-    digitalWrite(23, LOW);
-    digitalWrite(24, HIGH);
-    digitalWrite(25, HIGH);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
+    digitalWrite(BDPIN_LED_USER_2, LOW);
+    digitalWrite(BDPIN_LED_USER_3, LOW);
   }
-  else if (analogRead(0)>300 && analogRead(0)<400)
+  else if(analogRead(0)>300 && analogRead(0)<400)
   {
-    digitalWrite(23, LOW);
-    digitalWrite(24, LOW);
-    digitalWrite(25, HIGH);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
+    digitalWrite(BDPIN_LED_USER_2, HIGH);
+    digitalWrite(BDPIN_LED_USER_3, LOW);
   }
-  else if (analogRead(0)>400 && analogRead(0)<500)
+  else if(analogRead(0)>400 && analogRead(0)<500)
   {
-    digitalWrite(23, LOW);
-    digitalWrite(24, LOW);
-    digitalWrite(25, LOW);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
+    digitalWrite(BDPIN_LED_USER_2, HIGH);
+    digitalWrite(BDPIN_LED_USER_3, HIGH);
   }
   Serial.println(analogRead(0), DEC);
   delay(100);
