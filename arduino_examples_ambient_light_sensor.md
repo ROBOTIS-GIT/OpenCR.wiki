@@ -1,5 +1,5 @@
 ## Overview
-It is a built-in ambient light sensor test on the OpenCR board.
+It is ambient light sensor test on the OpenCR board.
 
 [ambient light sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Ambient_Light_Sensor_SKU:DFR0026#Application)
 
