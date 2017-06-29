@@ -1,6 +1,7 @@
 ## Overview
 It is a built-in ambient light sensor test on the OpenCR board.
 
+![](https://www.dfrobot.com/wiki/images/3/31/DFR0026_Diagram.png)
 
 ## Test 
 LED turns off/on sequentially depending on the light received by the sensor.
