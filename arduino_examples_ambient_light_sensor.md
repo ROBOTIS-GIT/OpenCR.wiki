@@ -1,7 +1,17 @@
 ## Overview
 It is a built-in ambient light sensor test on the OpenCR board.
 
-![](https://www.dfrobot.com/wiki/images/3/31/DFR0026_Diagram.png)
+![](https://www.dfrobot.com/wiki/images/3/31/DFR0026_Diagram.png)  GREEN:SIGNAL  RED:VCC  BLACK:GND
+
+Supply Voltage : 3.3V to 5V 
+
+Illumination range : 1 Lux to 6000 Lux 
+
+Responsive time : 15us 
+
+Interface : Analog 
+
+Size : 22x30mm 
 
 ## Test 
 LED turns off/on sequentially depending on the light received by the sensor.
