@@ -1,18 +1,18 @@
 ## Overview
 It is ambient light sensor test on the OpenCR board.
 
-[ambient light sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Ambient_Light_Sensor_SKU:DFR0026#Application)
-
 ![](https://www.dfrobot.com/wiki/images/3/31/DFR0026_Diagram.png)  
 
-Green:signal Red:vcc Black:gnd
+* PIN OUT
+  - Green:signal
+  - Red:vcc
+  - Black:gnd
 
-Supply Voltage : 3.3V to 5V 
-
-Illumination range : 1 Lux to 6000 Lux 
-
-Interface : Analog 
-
+* SPECIFICATION
+  - [ambient light sensor specification](https://www.dfrobot.com/wiki/index.php/DFRobot_Ambient_Light_Sensor_SKU:DFR0026#Application)
+  - Supply Voltage : 3.3V to 5V 
+  - Illumination range : 1 Lux to 6000 Lux 
+  - Interface : Analog
 
 ## Test 
 LED turns off/on sequentially depending on the light received by the sensor.
