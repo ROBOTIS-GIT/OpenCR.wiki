@@ -5,7 +5,7 @@ It is joystic test on the OpenCR board.
 
 * SPECIFICATION
   - [joystic sensor specification](https://www.dfrobot.com/wiki/index.php/Joystick_Module_For_Arduino_(SKU:DFR0061))
-  - Interface: Analog
+  - Interface : Analog
 
 ## Test 
 This time, the test to try with Joystic is to get the output value according to the input.
