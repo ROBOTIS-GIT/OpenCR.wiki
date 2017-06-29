@@ -6,9 +6,9 @@ It is rotation sensor test on the OpenCR board.
 * SPECIFICATION
   - [rotation sensor specification](https://www.dfrobot.com/wiki/index.php/Digital_Tilt_Sensor_SKU:DFR0028
 )
-  - Rotation Angle: 3600 degrees
-  - Supply Voltage: 3.3V to 5V 
-  - Interface: Analog
+  - Rotation Angle : 3600 degrees
+  - Supply Voltage : 3.3V to 5V 
+  - Interface : Analog
 
 ## Test 
 
