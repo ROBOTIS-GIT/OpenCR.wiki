@@ -1,25 +1,21 @@
 ## Overview
-It is a built-in ambient light sensor test on the OpenCR board.
+It is a built-in joystic test on the OpenCR board.
 
 
 ## Test 
-There are 5 LEDs available in OpenCR, USER1 ~ 4, and the LED connected to base 13 of Arduino.
-USER1 ~ 4 arduino pin numbers are defined as follows. When the corresponding pin is output as High / Low, the LED turns on / off.
+This time, the test to try with Joystic is to get the output value according to the input.
+We will look at the X Y Z values ​​that change depending on how we move.
+Here's the code below.
+
 ```
-#define BDPIN_LED_USER_1        22
-#define BDPIN_LED_USER_2        23
-#define BDPIN_LED_USER_3        24
-#define BDPIN_LED_USER_4        25
+#define X A0
+#define Y A1
+#define Z A2
 ```
 
 It is a code that sequentially turns on and off all the LEDs.
 
 ```C++
-
-#define X A0
-#define Y A1
-#define Z A2
-
 void setup()
 {
   Serial.begin(9600);
