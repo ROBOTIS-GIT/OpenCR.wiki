@@ -59,7 +59,5 @@ void loop()
 
 ## Result
 
-.. raw:: html
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/eqZsd12g0VI?list=PLRG6WP3c31_VTd-u90LVXaT1B8NMjCSoj" frameborder="0" allowfullscreen></iframe>
+[![](https://img.youtu.be/eqZsd12g0VI/0.jpg)](https://youtu.be/eqZsd12g0VI)
 
