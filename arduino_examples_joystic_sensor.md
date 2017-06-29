@@ -10,6 +10,7 @@ It is joystic test on the OpenCR board.
 ## Test 
 Joystic is to get the output value according to the input.
 We will look at the X Y Z values ​​that change depending on how we move.
+Signal of x,y and z is connected to A0, A1, A2 of Arduino.
 
 
 ```
@@ -18,7 +19,7 @@ We will look at the X Y Z values ​​that change depending on how we move.
 #define Z A2
 ```
 
-It is a code that sequentially turns on and off all the LEDs.
+TODO
 
 ```C++
 void setup()
