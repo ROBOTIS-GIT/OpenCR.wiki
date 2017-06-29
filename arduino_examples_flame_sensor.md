@@ -11,7 +11,6 @@ It is flame sensor test on the OpenCR board.
 * SPECIFICATION
   - [flame sensor specification](https://www.dfrobot.com/wiki/index.php/Flame_sensor_SKU:_DFR0076)
   - Detection range : 20cm(4.8V) ~ 100cm(1V)
-  - Rang of Spectral Bandwidth : 760nm to 1100nm
   - Supply Voltage : 3.3V to 5V 
   - Interface : Analog
 
