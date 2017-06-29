@@ -7,7 +7,6 @@ Supply Voltage: 3.3V to 5V
 
 Interface: Digital
 
-Size:22x30mm
 
 ## Test 
 
