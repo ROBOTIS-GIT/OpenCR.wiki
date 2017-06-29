@@ -9,22 +9,16 @@ Below is a pin connection diagram.
 Because it is a digital sensor, VCC, GND, and signal of sensor are connected to 5V, GND, D0 of OpenCR.
 
 ```
+#define SensorINPUT 0
 #define BDPIN_LED_USER_1        22
 #define BDPIN_LED_USER_2        23
 #define BDPIN_LED_USER_3        24
 #define BDPIN_LED_USER_4        25
-
 ```
 
 It is a code that sequentially turns on and off all the LEDs.
 
 ```C++
-
-#define SensorINPUT 0
-#define BDPIN_LED_USER_4 25
-#define BDPIN_LED_USER_3 24
-#define BDPIN_LED_USER_2 23
-#define BDPIN_LED_USER_1 22
 
 int LED[] = {BDPIN_LED_USER_1, BDPIN_LED_USER_2, BDPIN_LED_USER_3, BDPIN_LED_USER_4};
 int i = 0;
