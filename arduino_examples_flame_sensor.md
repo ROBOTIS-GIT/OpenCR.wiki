@@ -1,28 +1,26 @@
 ## Overview
-It is a built-in ambient light sensor test on the OpenCR board.
+It is a built-in flame sensor test on the OpenCR board.
 
 
 ## Test 
-There are 5 LEDs available in OpenCR, USER1 ~ 4, and the LED connected to base 13 of Arduino.
-USER1 ~ 4 arduino pin numbers are defined as follows. When the corresponding pin is output as High / Low, the LED turns on / off.
+
+If the flame is detected, I will try a simple test that turns on the led.
+If you light near the sensor, it outputs a high value close to 1024, so if the output exceeds 800, it will turn on the led.
+The connection circuit is connected to the VCC and GND of the sensor by 5V and GND of Arduino, and the signal value is connected to A0 of Arduino.
+
 ```
 #define BDPIN_LED_USER_1        22
-#define BDPIN_LED_USER_2        23
-#define BDPIN_LED_USER_3        24
-#define BDPIN_LED_USER_4        25
+#define flame 0
 ```
 
 It is a code that sequentially turns on and off all the LEDs.
 
 ```C++
 
-#define led_1 22
-#define flame 0
-
 void setup()
 {
   Serial.begin(9600);
-  pinMode(led_1, OUTPUT);
+  pinMode(BDPIN_LED_USER_1, OUTPUT);
 }
 
 void loop()
@@ -32,11 +30,11 @@ void loop()
 
   if(val>800)
   {
-    digitalWrite(led_1, LOW);
+    digitalWrite(BDPIN_LED_USER_1, LOW);
   }
   else
   {
-    digitalWrite(led_1, HIGH);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
   } 
 
   Serial.println(val,DEC);
