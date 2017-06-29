@@ -1,6 +1,9 @@
 ## Overview
 It is a built-in rotation sensor test on the OpenCR board.
 
+[rotation sensor specification](https://www.dfrobot.com/wiki/index.php/Digital_Tilt_Sensor_SKU:DFR0028
+)
+
 ![](http://cafefiles.naver.net/MjAxNzAzMDJfNzgg/MDAxNDg4NDI5NDUxNzgx.nzyQ-CwoEiaaKfhNKNsr5ZcsuXc8iayhlhajk2RHqnYg.gLII-64BR55-Ia5B73-gsOMwhTgx8gc1ZNUD7n8-GWgg.PNG.rlaqhrud852/DRF0058_pin.png)
 
 Operating Voltage: +3.3-5V DC
