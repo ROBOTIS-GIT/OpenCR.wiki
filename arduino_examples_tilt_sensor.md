@@ -1,6 +1,7 @@
 ## Overview
-It is a built-in tilt sensor test on the OpenCR board.
+It is a built-in tilt sensor test on the OpenCR 
 
+![](http://cafefiles.naver.net/MjAxNzAyMjJfNjIg/MDAxNDg3NzUwNzQzMjI2.GgdkVbUQc5irANIs9FtU1Zx29EDgwXG2TuQe3lxgwAIg.2pqTdk3k7NoO_2ZI14sogg-7w6cOm6nYpq7k9inNA7wg.PNG.rlaqhrud852/Tilt_Sensor_Connection_Diagram.png)
 
 ## Test 
 
