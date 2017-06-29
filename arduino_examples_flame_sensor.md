@@ -26,7 +26,7 @@ Signal is connected to A0 of Arduino.
 #define flame            0
 ```
 
-It is a code that sequentially turns on and off all the LEDs.
+TODO
 
 ```C++
 
