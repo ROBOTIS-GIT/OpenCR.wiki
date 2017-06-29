@@ -1,5 +1,5 @@
 ## Overview
-It is a built-in joystic test on the OpenCR board.
+It is joystic test on the OpenCR board.
 
 [joystic sensor specification](https://www.dfrobot.com/wiki/index.php/Joystick_Module_For_Arduino_(SKU:DFR0061))
 
