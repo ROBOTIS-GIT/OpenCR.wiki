@@ -8,9 +8,9 @@ It is joystic test on the OpenCR board.
   - Interface : Analog
 
 ## Test 
-This time, the test to try with Joystic is to get the output value according to the input.
+Joystic is to get the output value according to the input.
 We will look at the X Y Z values ​​that change depending on how we move.
-Here's the code below.
+
 
 ```
 #define X A0
