@@ -12,8 +12,8 @@ It is rotation sensor test on the OpenCR board.
 
 ## Test 
 
-Since the rotation sensor is an analog sensor, the output value varies depending on the degree of rotation.
-Rotation Sensor is used to show the flashing LED according to the degree of rotation,
+Rotation sensor is an analog sensor, the output value depending on the degree of rotation.
+The LED turned on/off depending on the degree of rotation.
 The signal pin is connected to A0 of OpenCR.
 
 ```
