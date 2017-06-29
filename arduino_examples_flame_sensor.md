@@ -16,9 +16,10 @@ It is flame sensor test on the OpenCR board.
 
 ## Test 
 
-If the flame is detected, I will try a simple test that turns on the led.
-If you light near the sensor, it outputs a high value close to 1024, so if the output exceeds 800, it will turn on the led.
-The connection circuit is connected to the VCC and GND of the sensor by 5V and GND of Arduino, and the signal value is connected to A0 of Arduino.
+If the flame is detected, turns on the led.
+Fire near the sensor, it outputs a high value close to 1024.
+If the output exceeds 800, led will turn on.
+Signal is connected to A0 of Arduino.
 
 ```
 #define BDPIN_LED_USER_1        22
