@@ -19,7 +19,7 @@ When you put your hand on the sensor, the led turn on/off sequentially and then 
 Tilt sensor is a digital sensor, signal of sensor is connected to D0 of OpenCR.
 
 ```
-#define SensorINPUT 0
+#define SensorINPUT             0
 #define BDPIN_LED_USER_1        22
 #define BDPIN_LED_USER_2        23
 #define BDPIN_LED_USER_3        24
