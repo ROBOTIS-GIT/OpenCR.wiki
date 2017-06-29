@@ -1,5 +1,5 @@
 ## Overview
-It is a built-in flame sensor test on the OpenCR board.
+It is flame sensor test on the OpenCR board.
 
 [flame sensor specification](https://www.dfrobot.com/wiki/index.php/Flame_sensor_SKU:_DFR0076)
 
