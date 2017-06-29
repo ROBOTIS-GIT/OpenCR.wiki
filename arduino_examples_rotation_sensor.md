@@ -3,8 +3,11 @@ It is a built-in ambient light sensor test on the OpenCR board.
 
 
 ## Test 
-There are 5 LEDs available in OpenCR, USER1 ~ 4, and the LED connected to base 13 of Arduino.
-USER1 ~ 4 arduino pin numbers are defined as follows. When the corresponding pin is output as High / Low, the LED turns on / off.
+
+Since the rotation sensor is an analog sensor, the output value varies depending on the degree of rotation.
+Rotation Sensor is used to show the flashing LED according to the degree of rotation,
+The signal pin is connected to A0 of OpenCR.
+
 ```
 #define BDPIN_LED_USER_1        22
 #define BDPIN_LED_USER_2        23
@@ -15,13 +18,6 @@ USER1 ~ 4 arduino pin numbers are defined as follows. When the corresponding pin
 It is a code that sequentially turns on and off all the LEDs.
 
 ```C++
-#define HIGH 0
-#define LOW 1
-
-#define led_1 25
-#define led_2 24
-#define led_3 23
-#define led_4 22
 
 const int analogInPin = A0;
 int sensorValue = 0;
@@ -29,10 +25,10 @@ int sensorValue = 0;
 void setup()
 {
   Serial.begin(9600);
-  pinMode(led_1, OUTPUT);
-  pinMode(led_2, OUTPUT);
-  pinMode(led_3, OUTPUT);
-  pinMode(led_4, OUTPUT);
+  pinMode(BDPIN_LED_USER_4, OUTPUT);
+  pinMode(BDPIN_LED_USER_3, OUTPUT);
+  pinMode(BDPIN_LED_USER_2, OUTPUT);
+  pinMode(BDPIN_LED_USER_1, OUTPUT);
 }
 
 void loop()
@@ -43,31 +39,31 @@ void loop()
 
   if(sensorValue>0 && sensorValue<50)
   {
-    digitalWrite(25, HIGH);
-    digitalWrite(24, LOW);
-    digitalWrite(23, LOW);
-    digitalWrite(22, LOW);
+    digitalWrite(BDPIN_LED_USER_4, LOW);
+    digitalWrite(BDPIN_LED_USER_3, HIGH);
+    digitalWrite(BDPIN_LED_USER_2, HIGH);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
   }
   if(sensorValue>50 && sensorValue<100)
   {
-    digitalWrite(25, HIGH);
-    digitalWrite(24, HIGH);
-    digitalWrite(23, LOW);
-    digitalWrite(22, LOW);
+    digitalWrite(BDPIN_LED_USER_4, LOW);
+    digitalWrite(BDPIN_LED_USER_3, LOW);
+    digitalWrite(BDPIN_LED_USER_2, HIGH);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
   }
   if(sensorValue>100 && sensorValue<150)
   {
-    digitalWrite(25, HIGH);
-    digitalWrite(24, HIGH);
-    digitalWrite(23, HIGH);
-    digitalWrite(22, LOW);
+    digitalWrite(BDPIN_LED_USER_4, LOW);
+    digitalWrite(BDPIN_LED_USER_3, LOW);
+    digitalWrite(BDPIN_LED_USER_2, LOW);
+    digitalWrite(BDPIN_LED_USER_1, HIGH);
   }
   if(sensorValue>200 && sensorValue<250)
   {
-    digitalWrite(25, HIGH);
-    digitalWrite(24, HIGH);
-    digitalWrite(23, HIGH);
-    digitalWrite(22, HIGH);
+    digitalWrite(BDPIN_LED_USER_4, LOW);
+    digitalWrite(BDPIN_LED_USER_3, LOW);
+    digitalWrite(BDPIN_LED_USER_2, LOW);
+    digitalWrite(BDPIN_LED_USER_1, LOW);
   }
   delay(100);
 }
