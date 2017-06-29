@@ -25,7 +25,7 @@ Connect the Tilt Sensor, Led_blue, and Led_red signal pins to D0, D1, and D2.
 #define led_red  2
 ```
 
-It is a code that LED turns on and off s.
+TODO
 
 ```C++
 
