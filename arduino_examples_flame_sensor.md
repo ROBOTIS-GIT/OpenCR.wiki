@@ -1,6 +1,7 @@
 ## Overview
 It is a built-in flame sensor test on the OpenCR board.
 
+![](http://cafefiles.naver.net/MjAxNzAzMDZfMTQw/MDAxNDg4NzgxMDEzNjU5.U_-8ZkbAVUUeuHxKkHKwBe_tHtzcsIfXqIsoGVnahiwg.twvY1yjRGhfqPXmEC2gk0YaAtgqVsi6znTS76zyp4T0g.JPEG.rlaqhrud852/DFR0076_Diagram_en.png)
 
 ## Test 
 
