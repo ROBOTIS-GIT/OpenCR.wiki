@@ -15,9 +15,8 @@ It is capacitive touch sensor test on the OpenCR board.
 
 ## Test 
 
-When you put your hand on the sensor, the led flashes sequentially and then the LED turns off when you take your hand.
-Below is a pin connection diagram.
-Because it is a digital sensor, VCC, GND, and signal of sensor are connected to 5V, GND, D0 of OpenCR.
+When you put your hand on the sensor, the led turn on/off sequentially and then the LED turns off when you take your hand.
+Tilt sensor is a digital sensor, signal of sensor is connected to D0 of OpenCR.
 
 ```
 #define SensorINPUT 0
