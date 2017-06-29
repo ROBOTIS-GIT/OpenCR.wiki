@@ -1,5 +1,5 @@
 ## Overview
-It is a built-in rotation sensor test on the OpenCR board.
+It is rotation sensor test on the OpenCR board.
 
 [rotation sensor specification](https://www.dfrobot.com/wiki/index.php/Digital_Tilt_Sensor_SKU:DFR0028
 )
