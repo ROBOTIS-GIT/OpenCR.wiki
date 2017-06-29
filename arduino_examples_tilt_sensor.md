@@ -1,5 +1,5 @@
 ## Overview
-It is a built-in tilt sensor test on the OpenCR 
+It is tilt sensor test on the OpenCR 
 
 [tilt sensor specification](https://www.dfrobot.com/wiki/index.php/Digital_Tilt_Sensor_SKU:DFR0028
 )
