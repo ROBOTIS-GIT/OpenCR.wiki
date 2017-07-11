@@ -38,8 +38,7 @@
  * [[EEPROM|arduino_examples_eeprom]]
  * [[OP3|arduino_examples_op3]]
  * [[SENSOR|arduino_examples_sensor]]
- * [[OpenManipulator Chain|arduino_examples_openmanipulator_chain]]
- * [[OpenManipulator SCARA|arduino_examples_openmanipulator_scara]]
+ * [[OpenManipulator|arduino_examples_openmanipulator]]
 
 
 
