@@ -55,45 +55,6 @@ The value of COM1 may be different depending on the environment connected to the
 
 
 
-# Update Bootloader in Windows
-
-
-## Install WinUSB Driver
-To install the boot loader on Windows using OpenCR's DFU mode, you need to install WinUSB driver.
-The driver installation is done using the zadig program and is downloaded from the link below.
-
-[http://zadig.akeo.ie/](http://zadig.akeo.ie/)
-
-
-Run the zadig and select the List All Devices option so you can see all your USB devices.
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_1.png?raw=true)
-
-
-Change the OpenCR board to DFU mode, select STM32 BOOTLOADER, and install it with the WinUSB driver.
-![https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_2.png?raw=true](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/dfu_2.png?raw=true)
-
-
-
-## Bootloader writing
-The STM32F7xx, which is used for the main MCU on the OpenCR board, supports DFU(Device Firmware Upgrade). This enables the built-in bootloader of the MCU by itself to boot the DFU protocol by using USB, primarily for the bootloader initialization, the recovery mode, and the bootloader update. The biggest advantage to let the users be able to use bootloader with USB but no other JTAG equipment. Write the firmware by using the DFU mode which is embedded in MCU without writing / debugging equipment, such as STLink.
-
-### Programmer Setting
-
-Select Tools → DFU-UTIL
-
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide7.png)
-
-
-### Run DFU mode.
-Press the Reset button while the Boot button is being pushed. This activates the DFU mode.
-
-![](http://turtlebot3.robotis.com/en/latest/_images/opencr_button_for_dfu.png)
-
-### Download the bootloader.
-
-Click Tools → Burn Bootloader to download the bootloader.
-
-![](http://turtlebot3.readthedocs.io/en/latest/_images/ide9.png)
 
 
 
