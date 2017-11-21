@@ -87,15 +87,15 @@ It has an 18-pin common GPIO expansion connector and is mapped to the GPIO pin o
 Pin Number | Arduino Pin | Pin Name      |Pin Number |Arduino Pin | Pin Name   |
 ---        | ---         | ---           |---        | ---        |---         |
 1          | -           | 3.3V          |2         |-           | GND    
-3          | 50          | BDPIN_GPIO_1  |2         |51          | BDPIN_GPIO_1      
-5          | 52          | BDPIN_GPIO_3  |4         |53          | BDPIN_GPIO_1      
-7          | 54          | BDPIN_GPIO_5  |6         |55          | BDPIN_GPIO_1      
-9          | 56          | BDPIN_GPIO_7  |8         |57          | BDPIN_GPIO_1      
-11         | 58          | BDPIN_GPIO_9  |10        |59          | BDPIN_GPIO_1      
-13         | 60          | BDPIN_GPIO_11 |12        |61          | BDPIN_GPIO_1      
-15         | 62          | BDPIN_GPIO_13 |14        |63          | BDPIN_GPIO_1      
-17         | 64          | BDPIN_GPIO_15 |16        |65          | BDPIN_GPIO_1      
-19         | 66          | BDPIN_GPIO_17 |18        |67          | BDPIN_GPIO_1      
+3          | 50          | BDPIN_GPIO_1  |4         |51          | BDPIN_GPIO_1      
+5          | 52          | BDPIN_GPIO_3  |6         |53          | BDPIN_GPIO_1      
+7          | 54          | BDPIN_GPIO_5  |8         |55          | BDPIN_GPIO_1      
+9          | 56          | BDPIN_GPIO_7  |10         |57          | BDPIN_GPIO_1      
+11         | 58          | BDPIN_GPIO_9  |12        |59          | BDPIN_GPIO_1      
+13         | 60          | BDPIN_GPIO_11 |14        |61          | BDPIN_GPIO_1      
+15         | 62          | BDPIN_GPIO_13 |16        |63          | BDPIN_GPIO_1      
+17         | 64          | BDPIN_GPIO_15 |18        |65          | BDPIN_GPIO_1      
+19         | 66          | BDPIN_GPIO_17 |20        |67          | BDPIN_GPIO_1      
 
 
 ## OLLO connector
