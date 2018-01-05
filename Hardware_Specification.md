@@ -98,3 +98,8 @@
 ### GPIO Pins
 
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_07.png?raw=true)
+
+
+### CAN Pins
+
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_08.png?raw=true)
