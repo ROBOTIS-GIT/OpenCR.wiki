@@ -38,6 +38,7 @@
  * [[OP3|arduino_examples_op3]]
  * [[SENSOR|arduino_examples_sensor]]
  * [[OpenManipulator|arduino_examples_openmanipulator]]
+ * [[CAN|arduino_examples_can]]
 
 
 
