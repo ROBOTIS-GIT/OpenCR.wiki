@@ -13,7 +13,7 @@
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenCR/specification_01.png?raw=true)
 
 ### Microcontroller
- * STM32F746NGH6 (LQFP144)
+ * STM32F746ZGT6 (LQFP144)
    * 32-bit ARM Cortex®-M7 with  FPU (216 MHz, 462 DMIPS)
    * 1-Mbyte Flash memory, 320-Kbyte RAM, L1 cache
 
